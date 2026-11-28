@@ -1,46 +1,47 @@
 {
-  "generated_at": "2026-11-28T16:49:27Z",
-  "hour_label": "2026-11-29T01",
+  "generated_at": "2026-11-28T22:45:12Z",
+  "hour_label": "2026-11-29T07",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "hamburg vs bayern",
-    "맨유 경기",
-    "바이에른 뮌헨",
-    "black tv",
-    "쾰른 대 엘버스베르크"
+    "신발",
+    "real madrid đấu với alavés",
+    "강릉시",
+    "신인감독 김연경 2",
+    "xrp 레저"
   ],
   "keywords": [
-    "리즈 유나이티드 대 코번트리"
+    "신인감독 김연경 2",
+    "국민연금공단"
   ],
   "items": [
     {
-      "id": "pine",
+      "id": "kite",
       "score": 98,
       "tag": "feed"
     },
     {
+      "id": "gift",
+      "score": 78,
+      "tag": "rotation"
+    },
+    {
       "id": "star",
-      "score": 94,
-      "tag": "feed"
+      "score": 72,
+      "tag": "rotation"
     },
     {
-      "id": "gbell",
-      "score": 91,
-      "tag": "feed"
-    },
-    {
-      "id": "crystal",
+      "id": "boot",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "snowglobe",
+      "id": "snowman",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "fence",
+      "id": "gbell",
       "score": 55,
       "tag": "rotation"
     }
