@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-11-28T07:38:27Z",
-  "hour_label": "2026-11-28T16",
+  "generated_at": "2026-11-28T16:49:27Z",
+  "hour_label": "2026-11-29T01",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "매매",
-    "사고",
-    "한남동",
-    "신민아",
-    "루친스키"
+    "hamburg vs bayern",
+    "맨유 경기",
+    "바이에른 뮌헨",
+    "black tv",
+    "쾰른 대 엘버스베르크"
   ],
   "keywords": [
-    "beach hazards statement"
+    "리즈 유나이티드 대 코번트리"
   ],
   "items": [
     {
-      "id": "flag",
+      "id": "pine",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "lamp",
+      "id": "star",
       "score": 94,
       "tag": "feed"
     },
     {
-      "id": "bench",
+      "id": "gbell",
       "score": 91,
       "tag": "feed"
     },
     {
-      "id": "kite",
+      "id": "crystal",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "gate",
+      "id": "snowglobe",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "fox",
+      "id": "fence",
       "score": 55,
       "tag": "rotation"
     }
