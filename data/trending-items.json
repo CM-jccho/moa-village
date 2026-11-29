@@ -1,47 +1,44 @@
 {
-  "generated_at": "2026-11-29T03:41:56Z",
-  "hour_label": "2026-11-29T12",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2026-11-29T13:16:13Z",
+  "hour_label": "2026-11-29T22",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "김영광",
-    "이정훈",
-    "정상빈",
-    "최근 북한의 군사분계선 침범과 우라늄 농축 시설 공개에 대한 최신 뉴스 알려줘",
-    "tsmc"
+    "everton đấu với liverpool",
+    "tvn",
+    "스완지 시티 대 카디프",
+    "철도",
+    "เอฟเวอร์ตัน พบ ลิเวอร์พูล"
   ],
-  "keywords": [
-    "제주특별자치도",
-    "posiciones de independiente santa fe contra atlético nacional"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "star",
-      "score": 98,
-      "tag": "feed"
+      "id": "wreath",
+      "score": 84,
+      "tag": "rotation"
     },
     {
-      "id": "deer",
-      "score": 95,
-      "tag": "feed"
-    },
-    {
-      "id": "kite",
-      "score": 92,
-      "tag": "feed"
-    },
-    {
-      "id": "gift",
-      "score": 89,
-      "tag": "feed"
+      "id": "flag",
+      "score": 78,
+      "tag": "rotation"
     },
     {
       "id": "fence",
+      "score": 72,
+      "tag": "rotation"
+    },
+    {
+      "id": "lamp",
+      "score": 66,
+      "tag": "rotation"
+    },
+    {
+      "id": "fox",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "boot",
+      "id": "snowglobe",
       "score": 55,
       "tag": "rotation"
     }
