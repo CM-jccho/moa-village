@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-11-28T22:45:12Z",
-  "hour_label": "2026-11-29T07",
+  "generated_at": "2026-11-29T03:41:56Z",
+  "hour_label": "2026-11-29T12",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "신발",
-    "real madrid đấu với alavés",
-    "강릉시",
-    "신인감독 김연경 2",
-    "xrp 레저"
+    "김영광",
+    "이정훈",
+    "정상빈",
+    "최근 북한의 군사분계선 침범과 우라늄 농축 시설 공개에 대한 최신 뉴스 알려줘",
+    "tsmc"
   ],
   "keywords": [
-    "신인감독 김연경 2",
-    "국민연금공단"
+    "제주특별자치도",
+    "posiciones de independiente santa fe contra atlético nacional"
   ],
   "items": [
     {
-      "id": "kite",
+      "id": "star",
       "score": 98,
       "tag": "feed"
     },
     {
+      "id": "deer",
+      "score": 95,
+      "tag": "feed"
+    },
+    {
+      "id": "kite",
+      "score": 92,
+      "tag": "feed"
+    },
+    {
       "id": "gift",
-      "score": 78,
-      "tag": "rotation"
+      "score": 89,
+      "tag": "feed"
     },
     {
-      "id": "star",
-      "score": 72,
-      "tag": "rotation"
-    },
-    {
-      "id": "boot",
-      "score": 66,
-      "tag": "rotation"
-    },
-    {
-      "id": "snowman",
+      "id": "fence",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "gbell",
+      "id": "boot",
       "score": 55,
       "tag": "rotation"
     }
