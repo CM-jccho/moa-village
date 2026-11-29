@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-11-29T13:16:13Z",
-  "hour_label": "2026-11-29T22",
+  "generated_at": "2026-11-29T21:41:29Z",
+  "hour_label": "2026-11-30T06",
   "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "everton đấu với liverpool",
-    "tvn",
-    "스완지 시티 대 카디프",
-    "철도",
-    "เอฟเวอร์ตัน พบ ลิเวอร์พูล"
+    "부동산",
+    "투자",
+    "이재명",
+    "가덕도신공항",
+    "설악산"
   ],
   "keywords": [],
   "items": [
     {
-      "id": "wreath",
+      "id": "kite",
       "score": 84,
       "tag": "rotation"
     },
     {
-      "id": "flag",
+      "id": "flower",
       "score": 78,
       "tag": "rotation"
     },
     {
-      "id": "fence",
+      "id": "carousel",
       "score": 72,
       "tag": "rotation"
     },
     {
-      "id": "lamp",
+      "id": "mushroom",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "fox",
+      "id": "gift",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "snowglobe",
+      "id": "lamp",
       "score": 55,
       "tag": "rotation"
     }
