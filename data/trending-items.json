@@ -1,47 +1,48 @@
 {
-  "generated_at": "2026-11-30T03:22:11Z",
-  "hour_label": "2026-11-30T12",
+  "generated_at": "2026-11-30T15:16:16Z",
+  "hour_label": "2026-12-01T00",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "우크라이나",
-    "세종 중학교",
-    "수소 자동차",
-    "안드레아 바바소리",
-    "혼인"
+    "그랜드 테프트 오토",
+    "함덕주",
+    "유지애",
+    "김성원",
+    "에코프로 비엠"
   ],
   "keywords": [
-    "고려아연",
-    "연합인포맥스"
+    "에코프로 비엠",
+    "세종특별자치시",
+    "russian ukraine war"
   ],
   "items": [
     {
-      "id": "kite",
+      "id": "well",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "star",
-      "score": 78,
-      "tag": "rotation"
-    },
-    {
       "id": "boot",
-      "score": 72,
-      "tag": "rotation"
+      "score": 95,
+      "tag": "feed"
     },
     {
-      "id": "windmill",
-      "score": 66,
-      "tag": "rotation"
+      "id": "mushroom",
+      "score": 91,
+      "tag": "feed"
     },
     {
-      "id": "bench",
-      "score": 60,
-      "tag": "rotation"
+      "id": "star",
+      "score": 83,
+      "tag": "feed"
     },
     {
-      "id": "aurora",
+      "id": "deer",
+      "score": 82,
+      "tag": "feed"
+    },
+    {
+      "id": "flower",
       "score": 55,
       "tag": "rotation"
     }
