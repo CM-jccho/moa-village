@@ -1,44 +1,47 @@
 {
-  "generated_at": "2026-11-29T21:41:29Z",
-  "hour_label": "2026-11-30T06",
-  "source": "rotation",
+  "generated_at": "2026-11-30T03:22:11Z",
+  "hour_label": "2026-11-30T12",
+  "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "부동산",
-    "투자",
-    "이재명",
-    "가덕도신공항",
-    "설악산"
+    "우크라이나",
+    "세종 중학교",
+    "수소 자동차",
+    "안드레아 바바소리",
+    "혼인"
   ],
-  "keywords": [],
+  "keywords": [
+    "고려아연",
+    "연합인포맥스"
+  ],
   "items": [
     {
       "id": "kite",
-      "score": 84,
-      "tag": "rotation"
+      "score": 98,
+      "tag": "feed"
     },
     {
-      "id": "flower",
+      "id": "star",
       "score": 78,
       "tag": "rotation"
     },
     {
-      "id": "carousel",
+      "id": "boot",
       "score": 72,
       "tag": "rotation"
     },
     {
-      "id": "mushroom",
+      "id": "windmill",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "gift",
+      "id": "bench",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "lamp",
+      "id": "aurora",
       "score": 55,
       "tag": "rotation"
     }
