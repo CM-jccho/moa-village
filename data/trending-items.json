@@ -1,44 +1,47 @@
 {
-  "generated_at": "2026-12-01T06:46:11Z",
-  "hour_label": "2026-12-01T15",
-  "source": "rotation",
+  "generated_at": "2026-12-02T04:20:53Z",
+  "hour_label": "2026-12-02T13",
+  "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "대한민국 해병대",
-    "고종욱",
-    "모두의 ai",
-    "스타 벅스 리 유저 블컵",
-    "재정"
+    "청주국제공항",
+    "잠실 르엘",
+    "태연",
+    "더불어민주당",
+    "중국"
   ],
-  "keywords": [],
+  "keywords": [
+    "태연",
+    "is lamelo ball playing tonight"
+  ],
   "items": [
     {
-      "id": "well",
+      "id": "kite",
+      "score": 98,
+      "tag": "feed"
+    },
+    {
+      "id": "lamp",
+      "score": 87,
+      "tag": "feed"
+    },
+    {
+      "id": "gate",
       "score": 84,
-      "tag": "rotation"
+      "tag": "feed"
     },
     {
-      "id": "windmill",
-      "score": 78,
-      "tag": "rotation"
+      "id": "aurora",
+      "score": 81,
+      "tag": "feed"
     },
     {
-      "id": "wreath",
-      "score": 72,
-      "tag": "rotation"
-    },
-    {
-      "id": "snowman",
-      "score": 66,
-      "tag": "rotation"
-    },
-    {
-      "id": "pine",
+      "id": "carousel",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "gate",
+      "id": "star",
       "score": 55,
       "tag": "rotation"
     }
