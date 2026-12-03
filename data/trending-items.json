@@ -1,47 +1,48 @@
 {
-  "generated_at": "2026-12-02T04:20:53Z",
-  "hour_label": "2026-12-02T13",
+  "generated_at": "2026-12-03T04:53:23Z",
+  "hour_label": "2026-12-03T13",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "청주국제공항",
-    "잠실 르엘",
-    "태연",
-    "더불어민주당",
-    "중국"
+    "장영란",
+    "손흥민",
+    "김혜윤",
+    "한경",
+    "뉴스"
   ],
   "keywords": [
-    "태연",
-    "is lamelo ball playing tonight"
+    "winter weather advisory",
+    "atlético nacional vs independiente santa fe standings",
+    "posiciones de atlético nacional contra independiente santa fe"
   ],
   "items": [
     {
-      "id": "kite",
+      "id": "gift",
       "score": 98,
       "tag": "feed"
     },
     {
+      "id": "bell",
+      "score": 93,
+      "tag": "feed"
+    },
+    {
+      "id": "snowman",
+      "score": 89,
+      "tag": "feed"
+    },
+    {
+      "id": "wreath",
+      "score": 86,
+      "tag": "feed"
+    },
+    {
       "id": "lamp",
-      "score": 87,
-      "tag": "feed"
-    },
-    {
-      "id": "gate",
-      "score": 84,
-      "tag": "feed"
-    },
-    {
-      "id": "aurora",
-      "score": 81,
-      "tag": "feed"
-    },
-    {
-      "id": "carousel",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "star",
+      "id": "flower",
       "score": 55,
       "tag": "rotation"
     }
