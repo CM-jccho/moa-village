@@ -1,48 +1,44 @@
 {
-  "generated_at": "2026-12-03T04:53:23Z",
-  "hour_label": "2026-12-03T13",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2026-12-04T05:53:20Z",
+  "hour_label": "2026-12-04T14",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "장영란",
-    "손흥민",
-    "김혜윤",
+    "롯데하이마트",
+    "기상",
+    "머랭롤",
     "한경",
-    "뉴스"
+    "이현중"
   ],
-  "keywords": [
-    "winter weather advisory",
-    "atlético nacional vs independiente santa fe standings",
-    "posiciones de atlético nacional contra independiente santa fe"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "gift",
-      "score": 98,
-      "tag": "feed"
+      "id": "boot",
+      "score": 84,
+      "tag": "rotation"
     },
     {
-      "id": "bell",
-      "score": 93,
-      "tag": "feed"
+      "id": "fox",
+      "score": 78,
+      "tag": "rotation"
     },
     {
-      "id": "snowman",
-      "score": 89,
-      "tag": "feed"
+      "id": "aurora",
+      "score": 72,
+      "tag": "rotation"
     },
     {
-      "id": "wreath",
-      "score": 86,
-      "tag": "feed"
-    },
-    {
-      "id": "lamp",
-      "score": 60,
+      "id": "kite",
+      "score": 66,
       "tag": "rotation"
     },
     {
       "id": "flower",
+      "score": 60,
+      "tag": "rotation"
+    },
+    {
+      "id": "star",
       "score": 55,
       "tag": "rotation"
     }
