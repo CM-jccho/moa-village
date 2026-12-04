@@ -1,48 +1,46 @@
 {
-  "generated_at": "2026-12-04T14:42:09Z",
-  "hour_label": "2026-12-04T23",
+  "generated_at": "2026-12-04T22:27:53Z",
+  "hour_label": "2026-12-05T07",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "박철규",
-    "경상북도",
-    "sbs",
-    "한지민",
-    "정연"
+    "天气",
+    "드라마",
+    "셰필드 유나이티드 대 웨스트 햄",
+    "계엄",
+    "현대건설"
   ],
   "keywords": [
-    "정연",
-    "all i want for christmas is you",
-    "wake forest football playoff season"
+    "winter storm warning"
   ],
   "items": [
     {
-      "id": "kite",
+      "id": "wreath",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "flag",
-      "score": 92,
-      "tag": "feed"
-    },
-    {
-      "id": "wreath",
-      "score": 92,
+      "id": "boot",
+      "score": 94,
       "tag": "feed"
     },
     {
       "id": "candy",
-      "score": 89,
+      "score": 90,
       "tag": "feed"
     },
     {
-      "id": "pine",
+      "id": "bench",
+      "score": 66,
+      "tag": "rotation"
+    },
+    {
+      "id": "fox",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "well",
+      "id": "kite",
       "score": 55,
       "tag": "rotation"
     }
