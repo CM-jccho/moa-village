@@ -1,44 +1,48 @@
 {
-  "generated_at": "2026-12-04T05:53:20Z",
-  "hour_label": "2026-12-04T14",
-  "source": "rotation",
+  "generated_at": "2026-12-04T14:42:09Z",
+  "hour_label": "2026-12-04T23",
+  "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "롯데하이마트",
-    "기상",
-    "머랭롤",
-    "한경",
-    "이현중"
+    "박철규",
+    "경상북도",
+    "sbs",
+    "한지민",
+    "정연"
   ],
-  "keywords": [],
+  "keywords": [
+    "정연",
+    "all i want for christmas is you",
+    "wake forest football playoff season"
+  ],
   "items": [
     {
-      "id": "boot",
-      "score": 84,
-      "tag": "rotation"
-    },
-    {
-      "id": "fox",
-      "score": 78,
-      "tag": "rotation"
-    },
-    {
-      "id": "aurora",
-      "score": 72,
-      "tag": "rotation"
-    },
-    {
       "id": "kite",
-      "score": 66,
-      "tag": "rotation"
+      "score": 98,
+      "tag": "feed"
     },
     {
-      "id": "flower",
+      "id": "flag",
+      "score": 92,
+      "tag": "feed"
+    },
+    {
+      "id": "wreath",
+      "score": 92,
+      "tag": "feed"
+    },
+    {
+      "id": "candy",
+      "score": 89,
+      "tag": "feed"
+    },
+    {
+      "id": "pine",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "star",
+      "id": "well",
       "score": 55,
       "tag": "rotation"
     }
