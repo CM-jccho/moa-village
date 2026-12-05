@@ -1,47 +1,46 @@
 {
-  "generated_at": "2026-12-05T14:16:00Z",
-  "hour_label": "2026-12-05T23",
+  "generated_at": "2026-12-05T22:16:38Z",
+  "hour_label": "2026-12-06T07",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "뉴욕",
-    "지예은",
-    "브리스틀 시티 대 스완지 시티",
-    "sbs",
-    "chelsea đấu với liverpool"
+    "적금",
+    "예방 접종",
+    "맨시티",
+    "이적",
+    "지도"
   ],
   "keywords": [
-    "chelsea đấu với liverpool",
-    "chelsea vs liverpool"
+    "epic games christmas free games 2026"
   ],
   "items": [
     {
-      "id": "flag",
+      "id": "wreath",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "lamp",
-      "score": 95,
+      "id": "candy",
+      "score": 93,
       "tag": "feed"
     },
     {
-      "id": "bench",
-      "score": 91,
+      "id": "gbell",
+      "score": 89,
       "tag": "feed"
     },
     {
-      "id": "gift",
-      "score": 66,
-      "tag": "rotation"
+      "id": "snowglobe",
+      "score": 84,
+      "tag": "feed"
     },
     {
-      "id": "well",
+      "id": "windmill",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "bell",
+      "id": "flower",
       "score": 55,
       "tag": "rotation"
     }
