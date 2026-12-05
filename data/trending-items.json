@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-04T22:27:53Z",
-  "hour_label": "2026-12-05T07",
+  "generated_at": "2026-12-05T04:15:24Z",
+  "hour_label": "2026-12-05T13",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "天气",
-    "드라마",
-    "셰필드 유나이티드 대 웨스트 햄",
-    "계엄",
-    "현대건설"
+    "블리자드 엔터테인먼트",
+    "어머니",
+    "전북특별자치도교육청",
+    "이삭토스트",
+    "오경미"
   ],
   "keywords": [
-    "winter storm warning"
+    "전북특별자치도교육청"
   ],
   "items": [
     {
-      "id": "wreath",
+      "id": "star",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "boot",
-      "score": 94,
+      "id": "deer",
+      "score": 95,
       "tag": "feed"
     },
     {
-      "id": "candy",
-      "score": 90,
+      "id": "kite",
+      "score": 92,
       "tag": "feed"
     },
     {
-      "id": "bench",
+      "id": "gate",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "fox",
+      "id": "crystal",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "kite",
+      "id": "flower",
       "score": 55,
       "tag": "rotation"
     }
