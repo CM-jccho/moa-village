@@ -1,46 +1,47 @@
 {
-  "generated_at": "2026-12-05T04:15:24Z",
-  "hour_label": "2026-12-05T13",
+  "generated_at": "2026-12-05T14:16:00Z",
+  "hour_label": "2026-12-05T23",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "블리자드 엔터테인먼트",
-    "어머니",
-    "전북특별자치도교육청",
-    "이삭토스트",
-    "오경미"
+    "뉴욕",
+    "지예은",
+    "브리스틀 시티 대 스완지 시티",
+    "sbs",
+    "chelsea đấu với liverpool"
   ],
   "keywords": [
-    "전북특별자치도교육청"
+    "chelsea đấu với liverpool",
+    "chelsea vs liverpool"
   ],
   "items": [
     {
-      "id": "star",
+      "id": "flag",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "deer",
+      "id": "lamp",
       "score": 95,
       "tag": "feed"
     },
     {
-      "id": "kite",
-      "score": 92,
+      "id": "bench",
+      "score": 91,
       "tag": "feed"
     },
     {
-      "id": "gate",
+      "id": "gift",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "crystal",
+      "id": "well",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "flower",
+      "id": "bell",
       "score": 55,
       "tag": "rotation"
     }
