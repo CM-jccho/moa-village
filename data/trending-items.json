@@ -1,46 +1,44 @@
 {
-  "generated_at": "2026-12-05T22:16:38Z",
-  "hour_label": "2026-12-06T07",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2026-12-06T03:54:04Z",
+  "hour_label": "2026-12-06T12",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "적금",
-    "예방 접종",
-    "맨시티",
-    "이적",
-    "지도"
+    "휴직",
+    "이석희",
+    "기말고사",
+    "세종역",
+    "방탄소년단"
   ],
-  "keywords": [
-    "epic games christmas free games 2026"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "wreath",
-      "score": 98,
-      "tag": "feed"
+      "id": "bell",
+      "score": 84,
+      "tag": "rotation"
     },
     {
       "id": "candy",
-      "score": 93,
-      "tag": "feed"
+      "score": 78,
+      "tag": "rotation"
     },
     {
-      "id": "gbell",
-      "score": 89,
-      "tag": "feed"
+      "id": "crystal",
+      "score": 72,
+      "tag": "rotation"
     },
     {
-      "id": "snowglobe",
-      "score": 84,
-      "tag": "feed"
+      "id": "boot",
+      "score": 66,
+      "tag": "rotation"
     },
     {
-      "id": "windmill",
+      "id": "carousel",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "flower",
+      "id": "pine",
       "score": 55,
       "tag": "rotation"
     }
