@@ -1,44 +1,47 @@
 {
-  "generated_at": "2026-12-06T13:19:52Z",
-  "hour_label": "2026-12-06T22",
-  "source": "rotation",
+  "generated_at": "2026-12-06T21:48:00Z",
+  "hour_label": "2026-12-07T06",
+  "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "번리 대 프레스턴 노스 엔드",
-    "내일 날씨",
-    "owcs",
-    "국가유공자",
-    "cuaca besok"
+    "엔비디아",
+    "nfl",
+    "전투기",
+    "겨울",
+    "댈러스 대 세인트루이스 시티 sc"
   ],
-  "keywords": [],
+  "keywords": [
+    "엔비디아",
+    "겨울"
+  ],
   "items": [
     {
-      "id": "bell",
-      "score": 84,
-      "tag": "rotation"
+      "id": "boot",
+      "score": 98,
+      "tag": "feed"
     },
     {
-      "id": "windmill",
-      "score": 78,
-      "tag": "rotation"
+      "id": "wreath",
+      "score": 86,
+      "tag": "feed"
     },
     {
-      "id": "flower",
-      "score": 72,
-      "tag": "rotation"
+      "id": "well",
+      "score": 86,
+      "tag": "feed"
     },
     {
-      "id": "carousel",
-      "score": 66,
-      "tag": "rotation"
+      "id": "candy",
+      "score": 82,
+      "tag": "feed"
     },
     {
-      "id": "fox",
+      "id": "star",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "gbell",
+      "id": "bench",
       "score": 55,
       "tag": "rotation"
     }
