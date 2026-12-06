@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-06T03:54:04Z",
-  "hour_label": "2026-12-06T12",
+  "generated_at": "2026-12-06T13:19:52Z",
+  "hour_label": "2026-12-06T22",
   "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "휴직",
-    "이석희",
-    "기말고사",
-    "세종역",
-    "방탄소년단"
+    "번리 대 프레스턴 노스 엔드",
+    "내일 날씨",
+    "owcs",
+    "국가유공자",
+    "cuaca besok"
   ],
   "keywords": [],
   "items": [
@@ -18,27 +18,27 @@
       "tag": "rotation"
     },
     {
-      "id": "candy",
+      "id": "windmill",
       "score": 78,
       "tag": "rotation"
     },
     {
-      "id": "crystal",
+      "id": "flower",
       "score": 72,
       "tag": "rotation"
     },
     {
-      "id": "boot",
+      "id": "carousel",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "carousel",
+      "id": "fox",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "pine",
+      "id": "gbell",
       "score": 55,
       "tag": "rotation"
     }
