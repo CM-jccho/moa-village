@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-07T03:23:45Z",
-  "hour_label": "2026-12-07T12",
+  "generated_at": "2026-12-07T15:06:15Z",
+  "hour_label": "2026-12-08T00",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "전주시의회",
-    "게임",
-    "야구",
-    "정의선",
-    "데이터 센터"
+    "조윤희",
+    "배당",
+    "손예진",
+    "토마호크",
+    "tvn"
   ],
   "keywords": [
-    "gilded age season 4 episode 6"
+    "연구개발"
   ],
   "items": [
     {
-      "id": "flag",
+      "id": "kite",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "lamp",
-      "score": 94,
-      "tag": "feed"
+      "id": "deer",
+      "score": 78,
+      "tag": "rotation"
     },
     {
-      "id": "bench",
-      "score": 90,
-      "tag": "feed"
+      "id": "carousel",
+      "score": 72,
+      "tag": "rotation"
     },
     {
-      "id": "crystal",
+      "id": "boot",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "fox",
+      "id": "aurora",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "fence",
+      "id": "crystal",
       "score": 55,
       "tag": "rotation"
     }
