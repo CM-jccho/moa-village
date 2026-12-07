@@ -1,47 +1,46 @@
 {
-  "generated_at": "2026-12-06T21:48:00Z",
-  "hour_label": "2026-12-07T06",
+  "generated_at": "2026-12-07T03:23:45Z",
+  "hour_label": "2026-12-07T12",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "엔비디아",
-    "nfl",
-    "전투기",
-    "겨울",
-    "댈러스 대 세인트루이스 시티 sc"
+    "전주시의회",
+    "게임",
+    "야구",
+    "정의선",
+    "데이터 센터"
   ],
   "keywords": [
-    "엔비디아",
-    "겨울"
+    "gilded age season 4 episode 6"
   ],
   "items": [
     {
-      "id": "boot",
+      "id": "flag",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "wreath",
-      "score": 86,
+      "id": "lamp",
+      "score": 94,
       "tag": "feed"
     },
     {
-      "id": "well",
-      "score": 86,
+      "id": "bench",
+      "score": 90,
       "tag": "feed"
     },
     {
-      "id": "candy",
-      "score": 82,
-      "tag": "feed"
+      "id": "crystal",
+      "score": 66,
+      "tag": "rotation"
     },
     {
-      "id": "star",
+      "id": "fox",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "bench",
+      "id": "fence",
       "score": 55,
       "tag": "rotation"
     }
