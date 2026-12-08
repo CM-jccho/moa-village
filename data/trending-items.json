@@ -1,46 +1,44 @@
 {
-  "generated_at": "2026-12-08T04:18:39Z",
-  "hour_label": "2026-12-08T13",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2026-12-08T16:35:56Z",
+  "hour_label": "2026-12-09T01",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "여자 농구",
-    "이정효",
-    "피겨스케이팅",
-    "한경",
-    "김성근"
+    "교통",
+    "장현성",
+    "기내식",
+    "공무원시험",
+    "핫픽스"
   ],
-  "keywords": [
-    "박인비"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "well",
-      "score": 98,
-      "tag": "feed"
+      "id": "pine",
+      "score": 84,
+      "tag": "rotation"
     },
     {
-      "id": "boot",
-      "score": 95,
-      "tag": "feed"
+      "id": "gbell",
+      "score": 78,
+      "tag": "rotation"
     },
     {
-      "id": "mushroom",
-      "score": 92,
-      "tag": "feed"
+      "id": "star",
+      "score": 72,
+      "tag": "rotation"
     },
     {
-      "id": "snowglobe",
+      "id": "crystal",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "bell",
+      "id": "fence",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "deer",
+      "id": "gift",
       "score": 55,
       "tag": "rotation"
     }
