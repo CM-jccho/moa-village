@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-07T15:06:15Z",
-  "hour_label": "2026-12-08T00",
+  "generated_at": "2026-12-08T04:18:39Z",
+  "hour_label": "2026-12-08T13",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "조윤희",
-    "배당",
-    "손예진",
-    "토마호크",
-    "tvn"
+    "여자 농구",
+    "이정효",
+    "피겨스케이팅",
+    "한경",
+    "김성근"
   ],
   "keywords": [
-    "연구개발"
+    "박인비"
   ],
   "items": [
     {
-      "id": "kite",
+      "id": "well",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "deer",
-      "score": 78,
-      "tag": "rotation"
-    },
-    {
-      "id": "carousel",
-      "score": 72,
-      "tag": "rotation"
-    },
-    {
       "id": "boot",
+      "score": 95,
+      "tag": "feed"
+    },
+    {
+      "id": "mushroom",
+      "score": 92,
+      "tag": "feed"
+    },
+    {
+      "id": "snowglobe",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "aurora",
+      "id": "bell",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "crystal",
+      "id": "deer",
       "score": 55,
       "tag": "rotation"
     }
