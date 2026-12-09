@@ -1,46 +1,47 @@
 {
-  "generated_at": "2026-12-09T02:32:04Z",
-  "hour_label": "2026-12-09T11",
+  "generated_at": "2026-12-09T16:27:36Z",
+  "hour_label": "2026-12-10T01",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "서울시교육청",
-    "합병증",
-    "모덱 서스",
-    "싼타페",
-    "h-1b 비자"
+    "강정안",
+    "김사경",
+    "한국어린이집총연합회",
+    "보안",
+    "김승혜"
   ],
   "keywords": [
-    "h-1b 비자"
+    "한국어린이집총연합회",
+    "michael j. fox tracy pollan"
   ],
   "items": [
     {
-      "id": "well",
+      "id": "kite",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "boot",
-      "score": 95,
+      "id": "fox",
+      "score": 90,
       "tag": "feed"
     },
     {
-      "id": "mushroom",
-      "score": 92,
-      "tag": "feed"
+      "id": "crystal",
+      "score": 72,
+      "tag": "rotation"
     },
     {
-      "id": "deer",
+      "id": "flag",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "snowglobe",
+      "id": "flower",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "gbell",
+      "id": "bell",
       "score": 55,
       "tag": "rotation"
     }
