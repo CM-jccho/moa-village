@@ -1,18 +1,17 @@
 {
-  "generated_at": "2026-12-09T16:27:36Z",
-  "hour_label": "2026-12-10T01",
+  "generated_at": "2026-12-10T06:48:51Z",
+  "hour_label": "2026-12-10T15",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "강정안",
-    "김사경",
-    "한국어린이집총연합회",
-    "보안",
-    "김승혜"
+    "더 시즌즈",
+    "듄: 파트 3",
+    "차량 화재",
+    "한국장기조직기증원",
+    "기아"
   ],
   "keywords": [
-    "한국어린이집총연합회",
-    "michael j. fox tracy pollan"
+    "kbs 연예대상"
   ],
   "items": [
     {
@@ -21,27 +20,27 @@
       "tag": "feed"
     },
     {
-      "id": "fox",
-      "score": 90,
-      "tag": "feed"
+      "id": "fence",
+      "score": 78,
+      "tag": "rotation"
     },
     {
-      "id": "crystal",
+      "id": "gift",
       "score": 72,
       "tag": "rotation"
     },
     {
-      "id": "flag",
+      "id": "gate",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "flower",
+      "id": "bell",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "bell",
+      "id": "bench",
       "score": 55,
       "tag": "rotation"
     }
