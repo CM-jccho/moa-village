@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-10T06:48:51Z",
-  "hour_label": "2026-12-10T15",
+  "generated_at": "2026-12-11T00:00:28Z",
+  "hour_label": "2026-12-11T09",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "더 시즌즈",
-    "듄: 파트 3",
-    "차량 화재",
-    "한국장기조직기증원",
-    "기아"
+    "코요태",
+    "철도",
+    "백화점",
+    "나스닥 100",
+    "김지수"
   ],
   "keywords": [
-    "kbs 연예대상"
+    "연차"
   ],
   "items": [
     {
@@ -20,27 +20,27 @@
       "tag": "feed"
     },
     {
-      "id": "fence",
+      "id": "well",
       "score": 78,
       "tag": "rotation"
     },
     {
-      "id": "gift",
+      "id": "gate",
       "score": 72,
       "tag": "rotation"
     },
     {
-      "id": "gate",
+      "id": "fox",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "bell",
+      "id": "snowman",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "bench",
+      "id": "pine",
       "score": 55,
       "tag": "rotation"
     }
