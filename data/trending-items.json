@@ -1,46 +1,44 @@
 {
-  "generated_at": "2026-12-11T00:00:28Z",
-  "hour_label": "2026-12-11T09",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2026-12-11T14:56:54Z",
+  "hour_label": "2026-12-11T23",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "코요태",
-    "철도",
-    "백화점",
-    "나스닥 100",
-    "김지수"
+    "펍지 이스포츠",
+    "펀치 원숭이",
+    "김금희",
+    "경유",
+    "구속"
   ],
-  "keywords": [
-    "연차"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "kite",
-      "score": 98,
-      "tag": "feed"
+      "id": "pine",
+      "score": 84,
+      "tag": "rotation"
     },
     {
-      "id": "well",
+      "id": "gift",
       "score": 78,
       "tag": "rotation"
     },
     {
-      "id": "gate",
+      "id": "flag",
       "score": 72,
       "tag": "rotation"
     },
     {
-      "id": "fox",
+      "id": "crystal",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "snowman",
+      "id": "boot",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "pine",
+      "id": "carousel",
       "score": 55,
       "tag": "rotation"
     }
