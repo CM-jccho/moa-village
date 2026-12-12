@@ -1,42 +1,39 @@
 {
-  "generated_at": "2026-12-12T07:39:52Z",
-  "hour_label": "2026-12-12T16",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2026-12-12T23:59:41Z",
+  "hour_label": "2026-12-13T08",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "조국",
-    "아 던트 뉴스",
-    "빌 게이츠",
-    "정지선",
-    "김가연"
+    "날씨",
+    "맨체스터 시티 fc 대 첼시",
+    "홍역",
+    "로스앤젤레스 fc",
+    "코디 폰세"
   ],
-  "keywords": [
-    "김가연",
-    "천무 다연장로켓"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "kite",
-      "score": 98,
-      "tag": "feed"
+      "id": "snowman",
+      "score": 84,
+      "tag": "rotation"
     },
     {
-      "id": "bell",
+      "id": "crystal",
       "score": 78,
       "tag": "rotation"
     },
     {
-      "id": "carousel",
+      "id": "gbell",
       "score": 72,
       "tag": "rotation"
     },
     {
-      "id": "star",
+      "id": "deer",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "flower",
+      "id": "windmill",
       "score": 60,
       "tag": "rotation"
     },
