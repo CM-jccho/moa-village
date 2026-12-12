@@ -1,44 +1,47 @@
 {
-  "generated_at": "2026-12-11T14:56:54Z",
-  "hour_label": "2026-12-11T23",
-  "source": "rotation",
+  "generated_at": "2026-12-12T07:39:52Z",
+  "hour_label": "2026-12-12T16",
+  "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "펍지 이스포츠",
-    "펀치 원숭이",
-    "김금희",
-    "경유",
-    "구속"
+    "조국",
+    "아 던트 뉴스",
+    "빌 게이츠",
+    "정지선",
+    "김가연"
   ],
-  "keywords": [],
+  "keywords": [
+    "김가연",
+    "천무 다연장로켓"
+  ],
   "items": [
     {
-      "id": "pine",
-      "score": 84,
-      "tag": "rotation"
+      "id": "kite",
+      "score": 98,
+      "tag": "feed"
     },
     {
-      "id": "gift",
+      "id": "bell",
       "score": 78,
       "tag": "rotation"
     },
     {
-      "id": "flag",
+      "id": "carousel",
       "score": 72,
       "tag": "rotation"
     },
     {
-      "id": "crystal",
+      "id": "star",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "boot",
+      "id": "flower",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "carousel",
+      "id": "fox",
       "score": 55,
       "tag": "rotation"
     }
