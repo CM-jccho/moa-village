@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-12T23:59:41Z",
-  "hour_label": "2026-12-13T08",
+  "generated_at": "2026-12-13T13:16:21Z",
+  "hour_label": "2026-12-13T22",
   "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "날씨",
-    "맨체스터 시티 fc 대 첼시",
-    "홍역",
-    "로스앤젤레스 fc",
-    "코디 폰세"
+    "아틀레티코 대 발렌시아",
+    "明天的天氣",
+    "india national cricket team vs sri lanka national cricket team",
+    "lazio vs roma",
+    "공유"
   ],
   "keywords": [],
   "items": [
@@ -18,27 +18,27 @@
       "tag": "rotation"
     },
     {
-      "id": "crystal",
+      "id": "deer",
       "score": 78,
       "tag": "rotation"
     },
     {
-      "id": "gbell",
+      "id": "gate",
       "score": 72,
       "tag": "rotation"
     },
     {
-      "id": "deer",
+      "id": "wreath",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "windmill",
+      "id": "aurora",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "fox",
+      "id": "well",
       "score": 55,
       "tag": "rotation"
     }
