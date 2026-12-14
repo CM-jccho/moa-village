@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-14T04:59:27Z",
-  "hour_label": "2026-12-14T13",
+  "generated_at": "2026-12-14T22:25:03Z",
+  "hour_label": "2026-12-15T07",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "삼성반도체",
-    "12 월 14 일",
-    "셀트리온",
-    "뉴스1",
-    "나솔사계"
+    "주식",
+    "신민아",
+    "부산일보",
+    "조희대",
+    "암호화폐"
   ],
   "keywords": [
-    "셀트리온"
+    "doge mass layoffs halt settlement"
   ],
   "items": [
     {
-      "id": "pine",
+      "id": "bench",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "star",
-      "score": 95,
+      "id": "flag",
+      "score": 93,
       "tag": "feed"
     },
     {
-      "id": "gbell",
-      "score": 92,
-      "tag": "feed"
+      "id": "windmill",
+      "score": 72,
+      "tag": "rotation"
     },
     {
-      "id": "aurora",
+      "id": "pine",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "wreath",
+      "id": "star",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "kite",
+      "id": "bell",
       "score": 55,
       "tag": "rotation"
     }
