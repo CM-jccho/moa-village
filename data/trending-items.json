@@ -1,44 +1,46 @@
 {
-  "generated_at": "2026-12-13T13:16:21Z",
-  "hour_label": "2026-12-13T22",
-  "source": "rotation",
+  "generated_at": "2026-12-14T04:59:27Z",
+  "hour_label": "2026-12-14T13",
+  "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "아틀레티코 대 발렌시아",
-    "明天的天氣",
-    "india national cricket team vs sri lanka national cricket team",
-    "lazio vs roma",
-    "공유"
+    "삼성반도체",
+    "12 월 14 일",
+    "셀트리온",
+    "뉴스1",
+    "나솔사계"
   ],
-  "keywords": [],
+  "keywords": [
+    "셀트리온"
+  ],
   "items": [
     {
-      "id": "snowman",
-      "score": 84,
-      "tag": "rotation"
+      "id": "pine",
+      "score": 98,
+      "tag": "feed"
     },
     {
-      "id": "deer",
-      "score": 78,
-      "tag": "rotation"
+      "id": "star",
+      "score": 95,
+      "tag": "feed"
     },
     {
-      "id": "gate",
-      "score": 72,
-      "tag": "rotation"
+      "id": "gbell",
+      "score": 92,
+      "tag": "feed"
     },
     {
-      "id": "wreath",
+      "id": "aurora",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "aurora",
+      "id": "wreath",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "well",
+      "id": "kite",
       "score": 55,
       "tag": "rotation"
     }
