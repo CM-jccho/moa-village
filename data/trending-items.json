@@ -1,46 +1,44 @@
 {
-  "generated_at": "2026-12-14T22:25:03Z",
-  "hour_label": "2026-12-15T07",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2026-12-15T16:43:27Z",
+  "hour_label": "2026-12-16T01",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "주식",
-    "신민아",
-    "부산일보",
-    "조희대",
-    "암호화폐"
+    "위대한",
+    "생계",
+    "김구라",
+    "리사",
+    "재판"
   ],
-  "keywords": [
-    "doge mass layoffs halt settlement"
-  ],
+  "keywords": [],
   "items": [
     {
+      "id": "fox",
+      "score": 84,
+      "tag": "rotation"
+    },
+    {
+      "id": "lamp",
+      "score": 78,
+      "tag": "rotation"
+    },
+    {
       "id": "bench",
-      "score": 98,
-      "tag": "feed"
-    },
-    {
-      "id": "flag",
-      "score": 93,
-      "tag": "feed"
-    },
-    {
-      "id": "windmill",
       "score": 72,
       "tag": "rotation"
     },
     {
-      "id": "pine",
+      "id": "gbell",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "star",
+      "id": "crystal",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "bell",
+      "id": "well",
       "score": 55,
       "tag": "rotation"
     }
