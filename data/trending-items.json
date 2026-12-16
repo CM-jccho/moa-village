@@ -1,47 +1,46 @@
 {
-  "generated_at": "2026-12-16T07:59:58Z",
-  "hour_label": "2026-12-16T16",
+  "generated_at": "2026-12-16T18:53:30Z",
+  "hour_label": "2026-12-17T03",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "창원시",
-    "마비노기 모바일",
-    "임웅순",
-    "비음산",
-    "임영웅 아임 히어로 더 스타디움"
+    "psg",
+    "al-fayha vs al-nassr",
+    "fifa 인터컨티넨털컵",
+    "알파이하 대 알나스르",
+    "에어부산"
   ],
   "keywords": [
-    "마비노기 모바일",
-    "비음산"
+    "weather forecast snow storm"
   ],
   "items": [
     {
-      "id": "well",
+      "id": "snowman",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "boot",
-      "score": 95,
+      "id": "snowglobe",
+      "score": 94,
       "tag": "feed"
     },
     {
-      "id": "mushroom",
-      "score": 92,
+      "id": "crystal",
+      "score": 90,
       "tag": "feed"
     },
     {
-      "id": "gbell",
+      "id": "gate",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "snowglobe",
+      "id": "bell",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "kite",
+      "id": "candy",
       "score": 55,
       "tag": "rotation"
     }
