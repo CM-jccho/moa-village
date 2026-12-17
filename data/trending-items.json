@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-16T18:53:30Z",
-  "hour_label": "2026-12-17T03",
+  "generated_at": "2026-12-17T00:54:08Z",
+  "hour_label": "2026-12-17T09",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "psg",
-    "al-fayha vs al-nassr",
-    "fifa 인터컨티넨털컵",
-    "알파이하 대 알나스르",
-    "에어부산"
+    "인벤",
+    "카트라이더 cbt",
+    "윤성한",
+    "스페이스 엑스 스타링크",
+    "제32보병사단"
   ],
   "keywords": [
-    "weather forecast snow storm"
+    "ryan seacrest"
   ],
   "items": [
     {
-      "id": "snowman",
+      "id": "flag",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "snowglobe",
+      "id": "lamp",
       "score": 94,
       "tag": "feed"
     },
     {
-      "id": "crystal",
+      "id": "bench",
       "score": 90,
       "tag": "feed"
     },
     {
-      "id": "gate",
+      "id": "crystal",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "bell",
+      "id": "aurora",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "candy",
+      "id": "windmill",
       "score": 55,
       "tag": "rotation"
     }
