@@ -1,46 +1,44 @@
 {
-  "generated_at": "2026-12-17T07:11:42Z",
-  "hour_label": "2026-12-17T16",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2026-12-17T14:17:43Z",
+  "hour_label": "2026-12-17T23",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "ai 버블",
-    "박근형",
-    "퇴직금",
-    "jersey vs canada",
-    "남현희"
+    "스타필드 빌리지 청주",
+    "정동원",
+    "수익률",
+    "소방관",
+    "검단신도시"
   ],
-  "keywords": [
-    "gifts for dad"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "gift",
-      "score": 98,
-      "tag": "feed"
+      "id": "fence",
+      "score": 84,
+      "tag": "rotation"
     },
     {
-      "id": "gbell",
-      "score": 94,
-      "tag": "feed"
+      "id": "candy",
+      "score": 78,
+      "tag": "rotation"
     },
     {
       "id": "wreath",
-      "score": 90,
-      "tag": "feed"
+      "score": 72,
+      "tag": "rotation"
     },
     {
-      "id": "fence",
+      "id": "gate",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "well",
+      "id": "pine",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "deer",
+      "id": "carousel",
       "score": 55,
       "tag": "rotation"
     }
