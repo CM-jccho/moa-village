@@ -1,49 +1,46 @@
 {
-  "generated_at": "2026-12-17T19:41:41Z",
-  "hour_label": "2026-12-18T04",
+  "generated_at": "2026-12-17T23:35:37Z",
+  "hour_label": "2026-12-18T08",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "토마스 프랑크",
-    "대진연",
-    "스팀 겨울할인",
-    "혼인",
-    "김우석"
+    "고소영",
+    "vix",
+    "real ávila พบ เรอัลมาดริด",
+    "비서",
+    "유재석"
   ],
   "keywords": [
-    "대진연",
-    "스팀 겨울할인",
-    "연합뉴스",
-    "연구"
+    "비서"
   ],
   "items": [
     {
-      "id": "kite",
+      "id": "well",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "wreath",
-      "score": 80,
-      "tag": "feed"
-    },
-    {
       "id": "boot",
-      "score": 79,
+      "score": 95,
       "tag": "feed"
     },
     {
-      "id": "candy",
-      "score": 78,
+      "id": "mushroom",
+      "score": 92,
       "tag": "feed"
     },
     {
-      "id": "star",
+      "id": "flower",
+      "score": 66,
+      "tag": "rotation"
+    },
+    {
+      "id": "flag",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "bench",
+      "id": "fence",
       "score": 55,
       "tag": "rotation"
     }
