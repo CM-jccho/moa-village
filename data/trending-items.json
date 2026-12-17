@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-17T00:54:08Z",
-  "hour_label": "2026-12-17T09",
+  "generated_at": "2026-12-17T07:11:42Z",
+  "hour_label": "2026-12-17T16",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "인벤",
-    "카트라이더 cbt",
-    "윤성한",
-    "스페이스 엑스 스타링크",
-    "제32보병사단"
+    "ai 버블",
+    "박근형",
+    "퇴직금",
+    "jersey vs canada",
+    "남현희"
   ],
   "keywords": [
-    "ryan seacrest"
+    "gifts for dad"
   ],
   "items": [
     {
-      "id": "flag",
+      "id": "gift",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "lamp",
+      "id": "gbell",
       "score": 94,
       "tag": "feed"
     },
     {
-      "id": "bench",
+      "id": "wreath",
       "score": 90,
       "tag": "feed"
     },
     {
-      "id": "crystal",
+      "id": "fence",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "aurora",
+      "id": "well",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "windmill",
+      "id": "deer",
       "score": 55,
       "tag": "rotation"
     }
