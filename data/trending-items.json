@@ -1,44 +1,46 @@
 {
-  "generated_at": "2026-12-18T16:45:50Z",
-  "hour_label": "2026-12-19T01",
-  "source": "rotation",
+  "generated_at": "2026-12-18T21:06:52Z",
+  "hour_label": "2026-12-19T06",
+  "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "앤트로픽 주가",
-    "소방서",
-    "아들",
-    "김포시",
-    "gta"
+    "마우리시오 포체티노",
+    "트럼프",
+    "바이에른 대 베르더",
+    "프로시노네 대 라치오",
+    "라치오"
   ],
-  "keywords": [],
+  "keywords": [
+    "meghan lilibet coordinated christmas look"
+  ],
   "items": [
     {
-      "id": "fence",
-      "score": 84,
-      "tag": "rotation"
+      "id": "wreath",
+      "score": 98,
+      "tag": "feed"
     },
     {
-      "id": "star",
-      "score": 78,
-      "tag": "rotation"
+      "id": "candy",
+      "score": 94,
+      "tag": "feed"
     },
     {
-      "id": "crystal",
-      "score": 72,
-      "tag": "rotation"
+      "id": "gbell",
+      "score": 90,
+      "tag": "feed"
+    },
+    {
+      "id": "snowglobe",
+      "score": 86,
+      "tag": "feed"
     },
     {
       "id": "gate",
-      "score": 66,
-      "tag": "rotation"
-    },
-    {
-      "id": "kite",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "gbell",
+      "id": "crystal",
       "score": 55,
       "tag": "rotation"
     }
