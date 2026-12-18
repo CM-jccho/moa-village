@@ -1,47 +1,46 @@
 {
-  "generated_at": "2026-12-18T05:09:49Z",
-  "hour_label": "2026-12-18T14",
+  "generated_at": "2026-12-18T11:13:44Z",
+  "hour_label": "2026-12-18T20",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "kbo",
-    "차정원",
-    "인천광역시",
-    "해든이",
-    "이삭토스트"
+    "kbs",
+    "박동원",
+    "천천히 강렬하게",
+    "남희석",
+    "임은정"
   ],
   "keywords": [
-    "차정원",
-    "제주특별자치도"
+    "desean jackson"
   ],
   "items": [
     {
-      "id": "flower",
+      "id": "flag",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "well",
-      "score": 95,
+      "id": "lamp",
+      "score": 93,
       "tag": "feed"
     },
     {
-      "id": "star",
-      "score": 95,
+      "id": "bench",
+      "score": 89,
       "tag": "feed"
     },
     {
-      "id": "deer",
-      "score": 92,
-      "tag": "feed"
+      "id": "flower",
+      "score": 66,
+      "tag": "rotation"
     },
     {
-      "id": "pine",
+      "id": "gate",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "crystal",
+      "id": "wreath",
       "score": 55,
       "tag": "rotation"
     }
