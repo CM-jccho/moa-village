@@ -1,46 +1,44 @@
 {
-  "generated_at": "2026-12-18T11:13:44Z",
-  "hour_label": "2026-12-18T20",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2026-12-18T16:45:50Z",
+  "hour_label": "2026-12-19T01",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "kbs",
-    "박동원",
-    "천천히 강렬하게",
-    "남희석",
-    "임은정"
+    "앤트로픽 주가",
+    "소방서",
+    "아들",
+    "김포시",
+    "gta"
   ],
-  "keywords": [
-    "desean jackson"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "flag",
-      "score": 98,
-      "tag": "feed"
+      "id": "fence",
+      "score": 84,
+      "tag": "rotation"
     },
     {
-      "id": "lamp",
-      "score": 93,
-      "tag": "feed"
+      "id": "star",
+      "score": 78,
+      "tag": "rotation"
     },
     {
-      "id": "bench",
-      "score": 89,
-      "tag": "feed"
-    },
-    {
-      "id": "flower",
-      "score": 66,
+      "id": "crystal",
+      "score": 72,
       "tag": "rotation"
     },
     {
       "id": "gate",
+      "score": 66,
+      "tag": "rotation"
+    },
+    {
+      "id": "kite",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "wreath",
+      "id": "gbell",
       "score": 55,
       "tag": "rotation"
     }
