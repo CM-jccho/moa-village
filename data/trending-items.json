@@ -1,46 +1,47 @@
 {
-  "generated_at": "2026-12-17T23:35:37Z",
-  "hour_label": "2026-12-18T08",
+  "generated_at": "2026-12-18T05:09:49Z",
+  "hour_label": "2026-12-18T14",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "고소영",
-    "vix",
-    "real ávila พบ เรอัลมาดริด",
-    "비서",
-    "유재석"
+    "kbo",
+    "차정원",
+    "인천광역시",
+    "해든이",
+    "이삭토스트"
   ],
   "keywords": [
-    "비서"
+    "차정원",
+    "제주특별자치도"
   ],
   "items": [
     {
-      "id": "well",
+      "id": "flower",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "boot",
+      "id": "well",
       "score": 95,
       "tag": "feed"
     },
     {
-      "id": "mushroom",
+      "id": "star",
+      "score": 95,
+      "tag": "feed"
+    },
+    {
+      "id": "deer",
       "score": 92,
       "tag": "feed"
     },
     {
-      "id": "flower",
-      "score": 66,
-      "tag": "rotation"
-    },
-    {
-      "id": "flag",
+      "id": "pine",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "fence",
+      "id": "crystal",
       "score": 55,
       "tag": "rotation"
     }
