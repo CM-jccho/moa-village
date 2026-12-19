@@ -1,48 +1,50 @@
 {
-  "generated_at": "2026-12-19T06:07:51Z",
-  "hour_label": "2026-12-19T15",
+  "generated_at": "2026-12-19T11:55:22Z",
+  "hour_label": "2026-12-19T20",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "부산 kcc 대 울산 현대모비스",
-    "다크 웹",
-    "donald trump",
-    "칼 루이스",
-    "임영웅"
+    "권오을",
+    "로이킴",
+    "김민석",
+    "이선민",
+    "장재인"
   ],
   "keywords": [
-    "부산 kcc 대 울산 현대모비스"
+    "민혜연",
+    "rosie o'donnell daughter chelsea released",
+    "william kate leaving christmas lunch"
   ],
   "items": [
     {
-      "id": "well",
+      "id": "kite",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "boot",
-      "score": 95,
-      "tag": "feed"
-    },
-    {
-      "id": "mushroom",
+      "id": "flag",
       "score": 92,
       "tag": "feed"
     },
     {
-      "id": "snowman",
-      "score": 66,
-      "tag": "rotation"
+      "id": "wreath",
+      "score": 89,
+      "tag": "feed"
     },
     {
-      "id": "gate",
+      "id": "lamp",
+      "score": 89,
+      "tag": "feed"
+    },
+    {
+      "id": "windmill",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "flag",
-      "score": 55,
-      "tag": "rotation"
+      "id": "candy",
+      "score": 86,
+      "tag": "feed"
     }
   ]
 }
