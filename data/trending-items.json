@@ -1,46 +1,48 @@
 {
-  "generated_at": "2026-12-18T21:06:52Z",
-  "hour_label": "2026-12-19T06",
+  "generated_at": "2026-12-19T00:24:16Z",
+  "hour_label": "2026-12-19T09",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "마우리시오 포체티노",
-    "트럼프",
-    "바이에른 대 베르더",
-    "프로시노네 대 라치오",
-    "라치오"
+    "함양울산고속도로",
+    "버스",
+    "kt",
+    "2025 kbs 연예대상",
+    "이현중"
   ],
   "keywords": [
-    "meghan lilibet coordinated christmas look"
+    "2025 kbs 연예대상",
+    "한국배구연맹",
+    "pat mcafee"
   ],
   "items": [
     {
-      "id": "wreath",
+      "id": "kite",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "candy",
-      "score": 94,
+      "id": "bench",
+      "score": 79,
       "tag": "feed"
     },
     {
-      "id": "gbell",
-      "score": 90,
+      "id": "lamp",
+      "score": 77,
       "tag": "feed"
     },
     {
-      "id": "snowglobe",
-      "score": 86,
+      "id": "flower",
+      "score": 76,
       "tag": "feed"
     },
     {
-      "id": "gate",
+      "id": "aurora",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "crystal",
+      "id": "boot",
       "score": 55,
       "tag": "rotation"
     }
