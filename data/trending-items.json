@@ -1,46 +1,47 @@
 {
-  "generated_at": "2026-12-19T20:13:58Z",
-  "hour_label": "2026-12-20T05",
+  "generated_at": "2026-12-19T23:00:01Z",
+  "hour_label": "2026-12-20T08",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "바르셀로나 대 레알 소시에다드",
-    "ลิเวอร์พูล พบ สเปอร์ส",
-    "liverpool vs spurs",
-    "티비",
-    "리버풀 대 토트넘"
+    "롯데 자이언츠",
+    "왕즈이",
+    "ลำดับของ ลิเวอร์พูล พบ สเปอร์ส",
+    "마인츠 05 대 1. fc 쾰른",
+    "부동산"
   ],
   "keywords": [
-    "티비"
+    "김연경",
+    "seattle seahawks game today"
   ],
   "items": [
     {
-      "id": "well",
+      "id": "flag",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "boot",
-      "score": 95,
+      "id": "kite",
+      "score": 98,
       "tag": "feed"
-    },
-    {
-      "id": "mushroom",
-      "score": 92,
-      "tag": "feed"
-    },
-    {
-      "id": "star",
-      "score": 66,
-      "tag": "rotation"
     },
     {
       "id": "lamp",
+      "score": 94,
+      "tag": "feed"
+    },
+    {
+      "id": "bench",
+      "score": 91,
+      "tag": "feed"
+    },
+    {
+      "id": "gift",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "snowglobe",
+      "id": "gate",
       "score": 55,
       "tag": "rotation"
     }
