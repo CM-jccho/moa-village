@@ -1,48 +1,46 @@
 {
-  "generated_at": "2026-12-19T00:24:16Z",
-  "hour_label": "2026-12-19T09",
+  "generated_at": "2026-12-19T06:07:51Z",
+  "hour_label": "2026-12-19T15",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "함양울산고속도로",
-    "버스",
-    "kt",
-    "2025 kbs 연예대상",
-    "이현중"
+    "부산 kcc 대 울산 현대모비스",
+    "다크 웹",
+    "donald trump",
+    "칼 루이스",
+    "임영웅"
   ],
   "keywords": [
-    "2025 kbs 연예대상",
-    "한국배구연맹",
-    "pat mcafee"
+    "부산 kcc 대 울산 현대모비스"
   ],
   "items": [
     {
-      "id": "kite",
+      "id": "well",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "bench",
-      "score": 79,
+      "id": "boot",
+      "score": 95,
       "tag": "feed"
     },
     {
-      "id": "lamp",
-      "score": 77,
+      "id": "mushroom",
+      "score": 92,
       "tag": "feed"
     },
     {
-      "id": "flower",
-      "score": 76,
-      "tag": "feed"
+      "id": "snowman",
+      "score": 66,
+      "tag": "rotation"
     },
     {
-      "id": "aurora",
+      "id": "gate",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "boot",
+      "id": "flag",
       "score": 55,
       "tag": "rotation"
     }
