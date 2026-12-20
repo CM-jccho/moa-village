@@ -1,46 +1,47 @@
 {
-  "generated_at": "2026-12-20T07:58:25Z",
-  "hour_label": "2026-12-20T16",
+  "generated_at": "2026-12-20T14:25:45Z",
+  "hour_label": "2026-12-20T23",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "kbo 리그",
-    "실업",
-    "포항시",
-    "강원 fc",
-    "황우여"
+    "브라이턴 대 입스위치",
+    "레이더",
+    "파리바게뜨",
+    "선덜랜드 대 크리스털 팰리스",
+    "노팅엄 포레스트 대 에버턴"
   ],
   "keywords": [
-    "정호연"
+    "배달",
+    "powerball numbers last night"
   ],
   "items": [
     {
-      "id": "kite",
+      "id": "gate",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "crystal",
-      "score": 78,
-      "tag": "rotation"
+      "id": "lamp",
+      "score": 98,
+      "tag": "feed"
     },
     {
-      "id": "snowman",
-      "score": 72,
-      "tag": "rotation"
+      "id": "aurora",
+      "score": 92,
+      "tag": "feed"
     },
     {
-      "id": "flower",
+      "id": "flag",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "gift",
+      "id": "deer",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "lamp",
+      "id": "crystal",
       "score": 55,
       "tag": "rotation"
     }
