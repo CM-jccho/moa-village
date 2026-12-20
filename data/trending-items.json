@@ -1,44 +1,46 @@
 {
-  "generated_at": "2026-12-20T01:51:50Z",
-  "hour_label": "2026-12-20T10",
-  "source": "rotation",
+  "generated_at": "2026-12-20T07:58:25Z",
+  "hour_label": "2026-12-20T16",
+  "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "김예건",
-    "윤석화",
-    "아틀레티코 마드리드",
-    "키움 히어로즈",
-    "lg에너지솔루션"
+    "kbo 리그",
+    "실업",
+    "포항시",
+    "강원 fc",
+    "황우여"
   ],
-  "keywords": [],
+  "keywords": [
+    "정호연"
+  ],
   "items": [
     {
-      "id": "well",
-      "score": 84,
-      "tag": "rotation"
+      "id": "kite",
+      "score": 98,
+      "tag": "feed"
     },
     {
-      "id": "flower",
+      "id": "crystal",
       "score": 78,
       "tag": "rotation"
     },
     {
-      "id": "crystal",
+      "id": "snowman",
       "score": 72,
       "tag": "rotation"
     },
     {
-      "id": "carousel",
+      "id": "flower",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "deer",
+      "id": "gift",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "fox",
+      "id": "lamp",
       "score": 55,
       "tag": "rotation"
     }
