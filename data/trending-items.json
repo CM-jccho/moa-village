@@ -1,46 +1,44 @@
 {
-  "generated_at": "2026-12-20T19:16:33Z",
-  "hour_label": "2026-12-21T04",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2026-12-20T23:27:35Z",
+  "hour_label": "2026-12-21T08",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "pl",
-    "숲",
-    "อาร์เซนอล พบ แมนยู",
-    "arsenal đấu với man utd",
-    "al-nassr vs al kholood"
+    "뉴스",
+    "권소현",
+    "박지성",
+    "아시아나항공",
+    "강진광주고속도로"
   ],
-  "keywords": [
-    "대진연"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "kite",
-      "score": 98,
-      "tag": "feed"
+      "id": "crystal",
+      "score": 84,
+      "tag": "rotation"
     },
     {
-      "id": "bell",
+      "id": "lamp",
       "score": 78,
       "tag": "rotation"
     },
     {
-      "id": "bench",
+      "id": "flag",
       "score": 72,
       "tag": "rotation"
     },
     {
-      "id": "star",
+      "id": "kite",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "mushroom",
+      "id": "fence",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "candy",
+      "id": "bench",
       "score": 55,
       "tag": "rotation"
     }
