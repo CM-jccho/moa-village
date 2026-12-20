@@ -1,47 +1,44 @@
 {
-  "generated_at": "2026-12-19T23:00:01Z",
-  "hour_label": "2026-12-20T08",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2026-12-20T01:51:50Z",
+  "hour_label": "2026-12-20T10",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "롯데 자이언츠",
-    "왕즈이",
-    "ลำดับของ ลิเวอร์พูล พบ สเปอร์ส",
-    "마인츠 05 대 1. fc 쾰른",
-    "부동산"
+    "김예건",
+    "윤석화",
+    "아틀레티코 마드리드",
+    "키움 히어로즈",
+    "lg에너지솔루션"
   ],
-  "keywords": [
-    "김연경",
-    "seattle seahawks game today"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "flag",
-      "score": 98,
-      "tag": "feed"
+      "id": "well",
+      "score": 84,
+      "tag": "rotation"
     },
     {
-      "id": "kite",
-      "score": 98,
-      "tag": "feed"
+      "id": "flower",
+      "score": 78,
+      "tag": "rotation"
     },
     {
-      "id": "lamp",
-      "score": 94,
-      "tag": "feed"
+      "id": "crystal",
+      "score": 72,
+      "tag": "rotation"
     },
     {
-      "id": "bench",
-      "score": 91,
-      "tag": "feed"
+      "id": "carousel",
+      "score": 66,
+      "tag": "rotation"
     },
     {
-      "id": "gift",
+      "id": "deer",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "gate",
+      "id": "fox",
       "score": 55,
       "tag": "rotation"
     }
