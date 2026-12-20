@@ -1,47 +1,46 @@
 {
-  "generated_at": "2026-12-20T14:25:45Z",
-  "hour_label": "2026-12-20T23",
+  "generated_at": "2026-12-20T19:16:33Z",
+  "hour_label": "2026-12-21T04",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "브라이턴 대 입스위치",
-    "레이더",
-    "파리바게뜨",
-    "선덜랜드 대 크리스털 팰리스",
-    "노팅엄 포레스트 대 에버턴"
+    "pl",
+    "숲",
+    "อาร์เซนอล พบ แมนยู",
+    "arsenal đấu với man utd",
+    "al-nassr vs al kholood"
   ],
   "keywords": [
-    "배달",
-    "powerball numbers last night"
+    "대진연"
   ],
   "items": [
     {
-      "id": "gate",
+      "id": "kite",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "lamp",
-      "score": 98,
-      "tag": "feed"
+      "id": "bell",
+      "score": 78,
+      "tag": "rotation"
     },
     {
-      "id": "aurora",
-      "score": 92,
-      "tag": "feed"
+      "id": "bench",
+      "score": 72,
+      "tag": "rotation"
     },
     {
-      "id": "flag",
+      "id": "star",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "deer",
+      "id": "mushroom",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "crystal",
+      "id": "candy",
       "score": 55,
       "tag": "rotation"
     }
