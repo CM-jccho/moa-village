@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-21T05:25:04Z",
-  "hour_label": "2026-12-21T14",
+  "generated_at": "2026-12-21T14:59:02Z",
+  "hour_label": "2026-12-21T23",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "대우건설",
-    "포스코퓨처엠",
-    "서울 눈",
-    "테니스 선수",
-    "k-컬처밸리 아레나"
+    "골드만삭스",
+    "오영준",
+    "말자쇼",
+    "술",
+    "셀트리온"
   ],
   "keywords": [
-    "서울 눈"
+    "셀트리온"
   ],
   "items": [
     {
-      "id": "snowman",
+      "id": "pine",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "snowglobe",
+      "id": "star",
       "score": 95,
       "tag": "feed"
     },
     {
-      "id": "crystal",
+      "id": "gbell",
       "score": 92,
       "tag": "feed"
     },
     {
-      "id": "aurora",
+      "id": "gift",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "deer",
+      "id": "fence",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "lamp",
+      "id": "kite",
       "score": 55,
       "tag": "rotation"
     }
