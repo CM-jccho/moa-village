@@ -1,44 +1,46 @@
 {
-  "generated_at": "2026-12-20T23:27:35Z",
-  "hour_label": "2026-12-21T08",
-  "source": "rotation",
+  "generated_at": "2026-12-21T05:25:04Z",
+  "hour_label": "2026-12-21T14",
+  "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "뉴스",
-    "권소현",
-    "박지성",
-    "아시아나항공",
-    "강진광주고속도로"
+    "대우건설",
+    "포스코퓨처엠",
+    "서울 눈",
+    "테니스 선수",
+    "k-컬처밸리 아레나"
   ],
-  "keywords": [],
+  "keywords": [
+    "서울 눈"
+  ],
   "items": [
     {
+      "id": "snowman",
+      "score": 98,
+      "tag": "feed"
+    },
+    {
+      "id": "snowglobe",
+      "score": 95,
+      "tag": "feed"
+    },
+    {
       "id": "crystal",
-      "score": 84,
-      "tag": "rotation"
+      "score": 92,
+      "tag": "feed"
     },
     {
-      "id": "lamp",
-      "score": 78,
-      "tag": "rotation"
-    },
-    {
-      "id": "flag",
-      "score": 72,
-      "tag": "rotation"
-    },
-    {
-      "id": "kite",
+      "id": "aurora",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "fence",
+      "id": "deer",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "bench",
+      "id": "lamp",
       "score": 55,
       "tag": "rotation"
     }
