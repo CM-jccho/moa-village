@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-22T19:14:04Z",
-  "hour_label": "2026-12-23T04",
+  "generated_at": "2026-12-22T23:49:31Z",
+  "hour_label": "2026-12-23T08",
   "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "푸바오",
-    "국내총생산",
-    "일본 지진",
-    "청주",
-    "서천 지진"
+    "보험",
+    "삼성sdi",
+    "불",
+    "nvda",
+    "오픈ai"
   ],
   "keywords": [],
   "items": [
     {
-      "id": "fence",
+      "id": "boot",
       "score": 84,
       "tag": "rotation"
     },
     {
-      "id": "fox",
+      "id": "aurora",
       "score": 78,
       "tag": "rotation"
     },
     {
-      "id": "crystal",
+      "id": "lamp",
       "score": 72,
       "tag": "rotation"
     },
     {
-      "id": "deer",
+      "id": "bell",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "star",
+      "id": "pine",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "flag",
+      "id": "gbell",
       "score": 55,
       "tag": "rotation"
     }
