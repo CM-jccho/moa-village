@@ -1,46 +1,44 @@
 {
-  "generated_at": "2026-12-22T11:26:42Z",
-  "hour_label": "2026-12-22T20",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2026-12-22T19:14:04Z",
+  "hour_label": "2026-12-23T04",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "썬더스 대 울산 현대모비스",
-    "배임죄",
-    "디플러스 기아",
-    "이화 여대 학생 총회",
-    "에이블뉴스"
+    "푸바오",
+    "국내총생산",
+    "일본 지진",
+    "청주",
+    "서천 지진"
   ],
-  "keywords": [
-    "썬더스 대 울산 현대모비스"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "well",
-      "score": 98,
-      "tag": "feed"
+      "id": "fence",
+      "score": 84,
+      "tag": "rotation"
     },
     {
-      "id": "boot",
-      "score": 95,
-      "tag": "feed"
+      "id": "fox",
+      "score": 78,
+      "tag": "rotation"
     },
     {
-      "id": "mushroom",
-      "score": 92,
-      "tag": "feed"
+      "id": "crystal",
+      "score": 72,
+      "tag": "rotation"
     },
     {
-      "id": "snowman",
+      "id": "deer",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "windmill",
+      "id": "star",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "lamp",
+      "id": "flag",
       "score": 55,
       "tag": "rotation"
     }
