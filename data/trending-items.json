@@ -1,44 +1,46 @@
 {
-  "generated_at": "2026-12-22T03:52:24Z",
-  "hour_label": "2026-12-22T12",
-  "source": "rotation",
+  "generated_at": "2026-12-22T11:26:42Z",
+  "hour_label": "2026-12-22T20",
+  "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "유품 정리",
-    "국무회의",
-    "축구 감독",
-    "강원 fc",
-    "경기도"
+    "썬더스 대 울산 현대모비스",
+    "배임죄",
+    "디플러스 기아",
+    "이화 여대 학생 총회",
+    "에이블뉴스"
   ],
-  "keywords": [],
+  "keywords": [
+    "썬더스 대 울산 현대모비스"
+  ],
   "items": [
     {
       "id": "well",
-      "score": 84,
-      "tag": "rotation"
+      "score": 98,
+      "tag": "feed"
     },
     {
-      "id": "windmill",
-      "score": 78,
-      "tag": "rotation"
+      "id": "boot",
+      "score": 95,
+      "tag": "feed"
     },
     {
-      "id": "crystal",
-      "score": 72,
-      "tag": "rotation"
+      "id": "mushroom",
+      "score": 92,
+      "tag": "feed"
     },
     {
-      "id": "fence",
+      "id": "snowman",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "gift",
+      "id": "windmill",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "kite",
+      "id": "lamp",
       "score": 55,
       "tag": "rotation"
     }
