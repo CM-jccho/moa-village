@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-22T23:49:31Z",
-  "hour_label": "2026-12-23T08",
+  "generated_at": "2026-12-23T05:51:48Z",
+  "hour_label": "2026-12-23T14",
   "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "보험",
-    "삼성sdi",
-    "불",
-    "nvda",
-    "오픈ai"
+    "충남혁신도시",
+    "김주원",
+    "경남신문",
+    "에어서울",
+    "범죄"
   ],
   "keywords": [],
   "items": [
     {
-      "id": "boot",
+      "id": "bench",
       "score": 84,
       "tag": "rotation"
     },
     {
-      "id": "aurora",
+      "id": "star",
       "score": 78,
       "tag": "rotation"
     },
     {
-      "id": "lamp",
+      "id": "gbell",
       "score": 72,
       "tag": "rotation"
     },
     {
-      "id": "bell",
+      "id": "flower",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "pine",
+      "id": "flag",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "gbell",
+      "id": "fox",
       "score": 55,
       "tag": "rotation"
     }
