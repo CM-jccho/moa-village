@@ -1,44 +1,48 @@
 {
-  "generated_at": "2026-12-23T05:51:48Z",
-  "hour_label": "2026-12-23T14",
-  "source": "rotation",
+  "generated_at": "2026-12-23T13:37:07Z",
+  "hour_label": "2026-12-23T22",
+  "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "충남혁신도시",
-    "김주원",
-    "경남신문",
-    "에어서울",
-    "범죄"
+    "괴산사랑",
+    "서현숙",
+    "persib bandung vs bhayangkara fc",
+    "김연경",
+    "파운드리"
   ],
-  "keywords": [],
+  "keywords": [
+    "김연경",
+    "is the stock market open on christmas eve",
+    "norad santa tracker 2026"
+  ],
   "items": [
     {
-      "id": "bench",
+      "id": "kite",
+      "score": 98,
+      "tag": "feed"
+    },
+    {
+      "id": "wreath",
+      "score": 87,
+      "tag": "feed"
+    },
+    {
+      "id": "gift",
+      "score": 87,
+      "tag": "feed"
+    },
+    {
+      "id": "candy",
       "score": 84,
-      "tag": "rotation"
+      "tag": "feed"
     },
     {
-      "id": "star",
-      "score": 78,
-      "tag": "rotation"
-    },
-    {
-      "id": "gbell",
-      "score": 72,
-      "tag": "rotation"
-    },
-    {
-      "id": "flower",
-      "score": 66,
-      "tag": "rotation"
-    },
-    {
-      "id": "flag",
+      "id": "well",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "fox",
+      "id": "mushroom",
       "score": 55,
       "tag": "rotation"
     }
