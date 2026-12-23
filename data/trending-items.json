@@ -1,19 +1,17 @@
 {
-  "generated_at": "2026-12-23T13:37:07Z",
-  "hour_label": "2026-12-23T22",
+  "generated_at": "2026-12-23T19:55:12Z",
+  "hour_label": "2026-12-24T04",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "괴산사랑",
-    "서현숙",
-    "persib bandung vs bhayangkara fc",
-    "김연경",
-    "파운드리"
+    "알나스르",
+    "al nassr",
+    "국가보안법 폐지",
+    "알아흘리 사우디 대 알나스르",
+    "이언주"
   ],
   "keywords": [
-    "김연경",
-    "is the stock market open on christmas eve",
-    "norad santa tracker 2026"
+    "연세대"
   ],
   "items": [
     {
@@ -22,19 +20,19 @@
       "tag": "feed"
     },
     {
-      "id": "wreath",
-      "score": 87,
-      "tag": "feed"
+      "id": "windmill",
+      "score": 78,
+      "tag": "rotation"
     },
     {
-      "id": "gift",
-      "score": 87,
-      "tag": "feed"
+      "id": "snowglobe",
+      "score": 72,
+      "tag": "rotation"
     },
     {
-      "id": "candy",
-      "score": 84,
-      "tag": "feed"
+      "id": "boot",
+      "score": 66,
+      "tag": "rotation"
     },
     {
       "id": "well",
@@ -42,7 +40,7 @@
       "tag": "rotation"
     },
     {
-      "id": "mushroom",
+      "id": "snowman",
       "score": 55,
       "tag": "rotation"
     }
