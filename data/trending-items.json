@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-24T05:59:38Z",
-  "hour_label": "2026-12-24T14",
+  "generated_at": "2026-12-24T13:42:38Z",
+  "hour_label": "2026-12-24T22",
   "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "신현 송",
-    "풍자",
-    "сеул",
-    "장동혁",
-    "삼성중공업"
+    "원희",
+    "임혜진",
+    "설현",
+    "해리포터",
+    "cuaca besok"
   ],
   "keywords": [],
   "items": [
     {
-      "id": "candy",
+      "id": "deer",
       "score": 84,
       "tag": "rotation"
     },
     {
-      "id": "bell",
+      "id": "carousel",
       "score": 78,
       "tag": "rotation"
     },
     {
-      "id": "carousel",
+      "id": "gbell",
       "score": 72,
       "tag": "rotation"
     },
     {
-      "id": "mushroom",
+      "id": "boot",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "snowglobe",
+      "id": "star",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "pine",
+      "id": "well",
       "score": 55,
       "tag": "rotation"
     }
