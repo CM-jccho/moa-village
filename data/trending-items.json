@@ -1,31 +1,33 @@
 {
-  "generated_at": "2026-12-24T13:42:38Z",
-  "hour_label": "2026-12-24T22",
-  "source": "rotation",
+  "generated_at": "2026-12-24T19:56:24Z",
+  "hour_label": "2026-12-25T04",
+  "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "원희",
-    "임혜진",
-    "설현",
-    "해리포터",
-    "cuaca besok"
+    "roblox",
+    "fc온라인",
+    "천천히 강렬하게 파트3",
+    "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
+    "에어버스 a321neo"
   ],
-  "keywords": [],
+  "keywords": [
+    "성시경 사랑이 눈에 보이는 것보다 가까이 있음"
+  ],
   "items": [
     {
-      "id": "deer",
-      "score": 84,
-      "tag": "rotation"
+      "id": "snowman",
+      "score": 98,
+      "tag": "feed"
     },
     {
-      "id": "carousel",
-      "score": 78,
-      "tag": "rotation"
+      "id": "snowglobe",
+      "score": 95,
+      "tag": "feed"
     },
     {
-      "id": "gbell",
-      "score": 72,
-      "tag": "rotation"
+      "id": "crystal",
+      "score": 92,
+      "tag": "feed"
     },
     {
       "id": "boot",
@@ -33,12 +35,12 @@
       "tag": "rotation"
     },
     {
-      "id": "star",
+      "id": "wreath",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "well",
+      "id": "mushroom",
       "score": 55,
       "tag": "rotation"
     }
