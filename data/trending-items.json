@@ -1,46 +1,49 @@
 {
-  "generated_at": "2026-12-23T19:55:12Z",
-  "hour_label": "2026-12-24T04",
+  "generated_at": "2026-12-24T00:13:39Z",
+  "hour_label": "2026-12-24T09",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "알나스르",
-    "al nassr",
-    "국가보안법 폐지",
-    "알아흘리 사우디 대 알나스르",
-    "이언주"
+    "이현중",
+    "이더리움",
+    "결혼식",
+    "항공사",
+    "산타"
   ],
   "keywords": [
-    "연세대"
+    "산타",
+    "lake effect snow warning",
+    "nocturne season 2",
+    "spacex starlink ukraine"
   ],
   "items": [
     {
-      "id": "kite",
+      "id": "snowman",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "windmill",
-      "score": 78,
-      "tag": "rotation"
+      "id": "gift",
+      "score": 87,
+      "tag": "feed"
     },
     {
-      "id": "snowglobe",
-      "score": 72,
-      "tag": "rotation"
+      "id": "bell",
+      "score": 85,
+      "tag": "feed"
     },
     {
-      "id": "boot",
-      "score": 66,
-      "tag": "rotation"
+      "id": "flag",
+      "score": 83,
+      "tag": "feed"
     },
     {
-      "id": "well",
+      "id": "candy",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "snowman",
+      "id": "windmill",
       "score": 55,
       "tag": "rotation"
     }
