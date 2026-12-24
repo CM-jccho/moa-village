@@ -1,49 +1,44 @@
 {
-  "generated_at": "2026-12-24T00:13:39Z",
-  "hour_label": "2026-12-24T09",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2026-12-24T05:59:38Z",
+  "hour_label": "2026-12-24T14",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "이현중",
-    "이더리움",
-    "결혼식",
-    "항공사",
-    "산타"
+    "신현 송",
+    "풍자",
+    "сеул",
+    "장동혁",
+    "삼성중공업"
   ],
-  "keywords": [
-    "산타",
-    "lake effect snow warning",
-    "nocturne season 2",
-    "spacex starlink ukraine"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "snowman",
-      "score": 98,
-      "tag": "feed"
-    },
-    {
-      "id": "gift",
-      "score": 87,
-      "tag": "feed"
+      "id": "candy",
+      "score": 84,
+      "tag": "rotation"
     },
     {
       "id": "bell",
-      "score": 85,
-      "tag": "feed"
+      "score": 78,
+      "tag": "rotation"
     },
     {
-      "id": "flag",
-      "score": 83,
-      "tag": "feed"
+      "id": "carousel",
+      "score": 72,
+      "tag": "rotation"
     },
     {
-      "id": "candy",
+      "id": "mushroom",
+      "score": 66,
+      "tag": "rotation"
+    },
+    {
+      "id": "snowglobe",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "windmill",
+      "id": "pine",
       "score": 55,
       "tag": "rotation"
     }
