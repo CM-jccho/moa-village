@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-25T05:50:33Z",
-  "hour_label": "2026-12-25T14",
+  "generated_at": "2026-12-25T13:35:53Z",
+  "hour_label": "2026-12-25T22",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "금오산케이블카",
-    "라이엇",
-    "여자 야구",
-    "김민",
-    "덤프 트럭"
+    "류효영",
+    "허인서",
+    "weather tomorrow",
+    "thời tiết ngày mai",
+    "cuaca besok"
   ],
   "keywords": [
-    "광화문 크리스마스 마켓",
-    "countdown to christmas"
+    "is price chopper open on christmas day",
+    "merry christmas song"
   ],
   "items": [
     {
@@ -41,7 +41,7 @@
       "tag": "rotation"
     },
     {
-      "id": "star",
+      "id": "boot",
       "score": 55,
       "tag": "rotation"
     }
