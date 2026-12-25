@@ -1,46 +1,48 @@
 {
-  "generated_at": "2026-12-24T19:56:24Z",
-  "hour_label": "2026-12-25T04",
+  "generated_at": "2026-12-25T00:08:24Z",
+  "hour_label": "2026-12-25T09",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "roblox",
-    "fc온라인",
-    "천천히 강렬하게 파트3",
-    "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
-    "에어버스 a321neo"
+    "다윈 누녜스",
+    "류현진",
+    "강진광주고속도로",
+    "김수현",
+    "다우 존스 산업평균지수"
   ],
   "keywords": [
-    "성시경 사랑이 눈에 보이는 것보다 가까이 있음"
+    "police dog auction backlash nebraska",
+    "christmas songs",
+    "amazon driver saves christmas surprise"
   ],
   "items": [
     {
-      "id": "snowman",
+      "id": "wreath",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "snowglobe",
-      "score": 95,
+      "id": "candy",
+      "score": 93,
       "tag": "feed"
     },
     {
-      "id": "crystal",
-      "score": 92,
+      "id": "gbell",
+      "score": 89,
+      "tag": "feed"
+    },
+    {
+      "id": "bench",
+      "score": 86,
       "tag": "feed"
     },
     {
       "id": "boot",
-      "score": 66,
-      "tag": "rotation"
-    },
-    {
-      "id": "wreath",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "mushroom",
+      "id": "fox",
       "score": 55,
       "tag": "rotation"
     }
