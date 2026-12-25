@@ -1,19 +1,18 @@
 {
-  "generated_at": "2026-12-25T00:08:24Z",
-  "hour_label": "2026-12-25T09",
+  "generated_at": "2026-12-25T05:50:33Z",
+  "hour_label": "2026-12-25T14",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "다윈 누녜스",
-    "류현진",
-    "강진광주고속도로",
-    "김수현",
-    "다우 존스 산업평균지수"
+    "금오산케이블카",
+    "라이엇",
+    "여자 야구",
+    "김민",
+    "덤프 트럭"
   ],
   "keywords": [
-    "police dog auction backlash nebraska",
-    "christmas songs",
-    "amazon driver saves christmas surprise"
+    "광화문 크리스마스 마켓",
+    "countdown to christmas"
   ],
   "items": [
     {
@@ -23,26 +22,26 @@
     },
     {
       "id": "candy",
-      "score": 93,
+      "score": 94,
       "tag": "feed"
     },
     {
       "id": "gbell",
-      "score": 89,
+      "score": 91,
+      "tag": "feed"
+    },
+    {
+      "id": "snowglobe",
+      "score": 87,
       "tag": "feed"
     },
     {
       "id": "bench",
-      "score": 86,
-      "tag": "feed"
-    },
-    {
-      "id": "boot",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "fox",
+      "id": "star",
       "score": 55,
       "tag": "rotation"
     }
