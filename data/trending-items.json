@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-25T19:46:05Z",
-  "hour_label": "2026-12-26T04",
+  "generated_at": "2026-12-25T23:54:27Z",
+  "hour_label": "2026-12-26T08",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "nba",
-    "뉴욕 대 샌안토니오",
-    "삼성전기",
-    "이선민",
-    "대한민국"
+    "임 혜인",
+    "도로",
+    "전북특별자치도",
+    "홈플러스",
+    "트럭"
   ],
   "keywords": [
-    "wednesday season 3"
+    "전북특별자치도"
   ],
   "items": [
     {
-      "id": "flag",
+      "id": "star",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "lamp",
-      "score": 94,
+      "id": "deer",
+      "score": 95,
       "tag": "feed"
     },
     {
-      "id": "bench",
-      "score": 90,
+      "id": "kite",
+      "score": 92,
       "tag": "feed"
     },
     {
-      "id": "candy",
+      "id": "flower",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "snowman",
+      "id": "windmill",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "crystal",
+      "id": "pine",
       "score": 55,
       "tag": "rotation"
     }
