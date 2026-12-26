@@ -1,29 +1,31 @@
 {
-  "generated_at": "2026-12-26T05:43:29Z",
-  "hour_label": "2026-12-26T14",
-  "source": "rotation",
+  "generated_at": "2026-12-26T12:52:42Z",
+  "hour_label": "2026-12-26T21",
+  "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "클리프 부스의 더 뻔뻔한 모험",
-    "운임",
-    "주주",
-    "전현무계획",
-    "류수영"
+    "애스턴 빌라 대 리즈 유나이티드",
+    "weather tomorrow",
+    "천궁",
+    "김원효",
+    "cuaca besok"
   ],
-  "keywords": [],
+  "keywords": [
+    "fox & friends"
+  ],
   "items": [
     {
-      "id": "snowglobe",
-      "score": 84,
-      "tag": "rotation"
+      "id": "fox",
+      "score": 98,
+      "tag": "feed"
     },
     {
-      "id": "lamp",
+      "id": "crystal",
       "score": 78,
       "tag": "rotation"
     },
     {
-      "id": "mushroom",
+      "id": "carousel",
       "score": 72,
       "tag": "rotation"
     },
@@ -33,12 +35,12 @@
       "tag": "rotation"
     },
     {
-      "id": "gbell",
+      "id": "flag",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "candy",
+      "id": "fence",
       "score": 55,
       "tag": "rotation"
     }
