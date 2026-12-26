@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-26T12:52:42Z",
-  "hour_label": "2026-12-26T21",
+  "generated_at": "2026-12-26T18:01:33Z",
+  "hour_label": "2026-12-27T03",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "애스턴 빌라 대 리즈 유나이티드",
-    "weather tomorrow",
-    "천궁",
-    "김원효",
-    "cuaca besok"
+    "헐 시티 대 리버풀",
+    "레스터 시티 대 afc 윔블던",
+    "기사",
+    "웨스트 햄 대 노리치 시티",
+    "군함"
   ],
   "keywords": [
-    "fox & friends"
+    "taylor sheridan tulsa king season 5"
   ],
   "items": [
     {
-      "id": "fox",
+      "id": "flag",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "crystal",
-      "score": 78,
-      "tag": "rotation"
+      "id": "lamp",
+      "score": 93,
+      "tag": "feed"
     },
     {
-      "id": "carousel",
-      "score": 72,
-      "tag": "rotation"
+      "id": "bench",
+      "score": 89,
+      "tag": "feed"
     },
     {
-      "id": "gate",
+      "id": "candy",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "flag",
+      "id": "carousel",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "fence",
+      "id": "flower",
       "score": 55,
       "tag": "rotation"
     }
