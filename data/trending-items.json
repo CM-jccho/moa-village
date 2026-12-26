@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-26T18:01:33Z",
-  "hour_label": "2026-12-27T03",
+  "generated_at": "2026-12-26T21:42:47Z",
+  "hour_label": "2026-12-27T06",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "헐 시티 대 리버풀",
-    "레스터 시티 대 afc 윔블던",
-    "기사",
-    "웨스트 햄 대 노리치 시티",
-    "군함"
+    "김종국",
+    "newcastle vs man city",
+    "풀럼 대 브라이턴 & 호브 앨비언 fc",
+    "미오탱",
+    "hull vs liverpool"
   ],
   "keywords": [
-    "taylor sheridan tulsa king season 5"
+    "풀럼 대 브라이턴 & 호브 앨비언 fc"
   ],
   "items": [
     {
-      "id": "flag",
+      "id": "well",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "lamp",
-      "score": 93,
+      "id": "boot",
+      "score": 95,
       "tag": "feed"
     },
     {
-      "id": "bench",
-      "score": 89,
+      "id": "mushroom",
+      "score": 92,
       "tag": "feed"
     },
     {
-      "id": "candy",
+      "id": "gift",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "carousel",
+      "id": "star",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "flower",
+      "id": "gbell",
       "score": 55,
       "tag": "rotation"
     }
