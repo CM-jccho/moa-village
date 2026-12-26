@@ -1,46 +1,44 @@
 {
-  "generated_at": "2026-12-25T23:54:27Z",
-  "hour_label": "2026-12-26T08",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2026-12-26T05:43:29Z",
+  "hour_label": "2026-12-26T14",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "임 혜인",
-    "도로",
-    "전북특별자치도",
-    "홈플러스",
-    "트럭"
+    "클리프 부스의 더 뻔뻔한 모험",
+    "운임",
+    "주주",
+    "전현무계획",
+    "류수영"
   ],
-  "keywords": [
-    "전북특별자치도"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "star",
-      "score": 98,
-      "tag": "feed"
+      "id": "snowglobe",
+      "score": 84,
+      "tag": "rotation"
     },
     {
-      "id": "deer",
-      "score": 95,
-      "tag": "feed"
+      "id": "lamp",
+      "score": 78,
+      "tag": "rotation"
     },
     {
-      "id": "kite",
-      "score": 92,
-      "tag": "feed"
+      "id": "mushroom",
+      "score": 72,
+      "tag": "rotation"
     },
     {
-      "id": "flower",
+      "id": "gate",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "windmill",
+      "id": "gbell",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "pine",
+      "id": "candy",
       "score": 55,
       "tag": "rotation"
     }
