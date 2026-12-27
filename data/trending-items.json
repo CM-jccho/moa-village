@@ -1,44 +1,47 @@
 {
-  "generated_at": "2026-12-27T01:27:07Z",
-  "hour_label": "2026-12-27T10",
-  "source": "rotation",
+  "generated_at": "2026-12-27T08:43:41Z",
+  "hour_label": "2026-12-27T17",
+  "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "서희원",
-    "박승규",
-    "thứ hạng của newcastle gặp man city",
-    "한화오션",
-    "조상우"
+    "윤태화",
+    "엠마왓슨",
+    "창원 lg 대 고양 소노",
+    "일기예보",
+    "기상청"
   ],
-  "keywords": [],
+  "keywords": [
+    "눈",
+    "snl tonight"
+  ],
   "items": [
     {
+      "id": "snowman",
+      "score": 98,
+      "tag": "feed"
+    },
+    {
       "id": "snowglobe",
-      "score": 84,
-      "tag": "rotation"
+      "score": 95,
+      "tag": "feed"
     },
     {
-      "id": "star",
-      "score": 78,
-      "tag": "rotation"
+      "id": "lamp",
+      "score": 92,
+      "tag": "feed"
     },
     {
-      "id": "carousel",
-      "score": 72,
-      "tag": "rotation"
+      "id": "crystal",
+      "score": 92,
+      "tag": "feed"
     },
     {
-      "id": "gift",
-      "score": 66,
-      "tag": "rotation"
-    },
-    {
-      "id": "windmill",
+      "id": "fox",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "gbell",
+      "id": "flag",
       "score": 55,
       "tag": "rotation"
     }
