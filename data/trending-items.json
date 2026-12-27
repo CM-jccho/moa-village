@@ -1,47 +1,46 @@
 {
-  "generated_at": "2026-12-27T16:04:09Z",
-  "hour_label": "2026-12-28T01",
+  "generated_at": "2026-12-27T20:36:35Z",
+  "hour_label": "2026-12-28T05",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "coventry city vs chelsea",
-    "첼시",
-    "제니",
-    "원더독스",
-    "천위페이"
+    "재판",
+    "프리미어리그",
+    "크리스털 팰리스 대 아스널",
+    "코번트리 시티 fc 대 첼시",
+    "맨유"
   ],
   "keywords": [
-    "coventry city vs chelsea",
-    "coventry vs chelsea"
+    "코번트리 시티 fc 대 첼시"
   ],
   "items": [
     {
-      "id": "flag",
+      "id": "pine",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "lamp",
+      "id": "star",
       "score": 95,
       "tag": "feed"
     },
     {
-      "id": "bench",
+      "id": "gbell",
       "score": 92,
       "tag": "feed"
     },
     {
-      "id": "candy",
+      "id": "well",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "aurora",
+      "id": "boot",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "mushroom",
+      "id": "aurora",
       "score": 55,
       "tag": "rotation"
     }
