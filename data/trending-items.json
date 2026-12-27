@@ -1,33 +1,31 @@
 {
-  "generated_at": "2026-12-26T21:42:47Z",
-  "hour_label": "2026-12-27T06",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2026-12-27T01:27:07Z",
+  "hour_label": "2026-12-27T10",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "김종국",
-    "newcastle vs man city",
-    "풀럼 대 브라이턴 & 호브 앨비언 fc",
-    "미오탱",
-    "hull vs liverpool"
+    "서희원",
+    "박승규",
+    "thứ hạng của newcastle gặp man city",
+    "한화오션",
+    "조상우"
   ],
-  "keywords": [
-    "풀럼 대 브라이턴 & 호브 앨비언 fc"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "well",
-      "score": 98,
-      "tag": "feed"
+      "id": "snowglobe",
+      "score": 84,
+      "tag": "rotation"
     },
     {
-      "id": "boot",
-      "score": 95,
-      "tag": "feed"
+      "id": "star",
+      "score": 78,
+      "tag": "rotation"
     },
     {
-      "id": "mushroom",
-      "score": 92,
-      "tag": "feed"
+      "id": "carousel",
+      "score": 72,
+      "tag": "rotation"
     },
     {
       "id": "gift",
@@ -35,7 +33,7 @@
       "tag": "rotation"
     },
     {
-      "id": "star",
+      "id": "windmill",
       "score": 60,
       "tag": "rotation"
     },
