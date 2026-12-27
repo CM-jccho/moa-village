@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-27T08:43:41Z",
-  "hour_label": "2026-12-27T17",
+  "generated_at": "2026-12-27T16:04:09Z",
+  "hour_label": "2026-12-28T01",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "윤태화",
-    "엠마왓슨",
-    "창원 lg 대 고양 소노",
-    "일기예보",
-    "기상청"
+    "coventry city vs chelsea",
+    "첼시",
+    "제니",
+    "원더독스",
+    "천위페이"
   ],
   "keywords": [
-    "눈",
-    "snl tonight"
+    "coventry city vs chelsea",
+    "coventry vs chelsea"
   ],
   "items": [
     {
-      "id": "snowman",
+      "id": "flag",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "snowglobe",
+      "id": "lamp",
       "score": 95,
       "tag": "feed"
     },
     {
-      "id": "lamp",
+      "id": "bench",
       "score": 92,
       "tag": "feed"
     },
     {
-      "id": "crystal",
-      "score": 92,
-      "tag": "feed"
+      "id": "candy",
+      "score": 66,
+      "tag": "rotation"
     },
     {
-      "id": "fox",
+      "id": "aurora",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "flag",
+      "id": "mushroom",
       "score": 55,
       "tag": "rotation"
     }
