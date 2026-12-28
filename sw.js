@@ -1,5 +1,5 @@
 /* MOA Village v2 — app shell cache */
-const CACHE = 'moa-village-v2';
+const CACHE = 'moa-village-v3';
 const ASSETS = [
   './',
   './index.html',
@@ -14,7 +14,13 @@ const ASSETS = [
   './assets/js/app.js',
   './data/trending-items.json',
   './manifest.webmanifest',
-  './icons/icon.svg'
+  './icons/icon.svg',
+  './icons/ui/house.png',
+  './icons/ui/shop.png',
+  './icons/ui/palette.png',
+  './icons/ui/friends.png',
+  './icons/ui/gem.png',
+  './icons/ui/sled.png'
 ];
 
 self.addEventListener('install', (e) => {
