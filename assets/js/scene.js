@@ -3,6 +3,15 @@
   'use strict';
   window.MV = window.MV || {};
   const C = () => MV.Catalog;
+  /* boarding reach for F and the on-screen buttons; must stay wider than the prompt radius in ui.js */
+  const BOARD_RADIUS = 130;
+  /* letter of a key press: Korean and other non-latin layouts fall back to the physical key */
+  const keyName = (e) => {
+    const k = String(e.key || '').toLowerCase();
+    if (k.length === 1 && k < '\x7f') return k;
+    const m = /^Key([A-Z])$/.exec(e.code || '');
+    return m ? m[1].toLowerCase() : k;
+  };
   const TAU = Math.PI * 2;
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   const lerp = (a, b, t) => a + (b - a) * t;
@@ -75,6 +84,7 @@
     },
 
     setVillage(v) {
+      this.exitVehicle(false);
       this.village = v;
       this.plan = MV.World.build(v);
       const st = MV.Store.state;
@@ -298,6 +308,7 @@
 
     /* ============================ spawns ============================ */
     spawnVehicles() {
+      this.exitVehicle(false); /* the list is rebuilt: get off first so the HUD and touch buttons come back */
       const st = MV.Store.state;
       const list = [];
       this.plan.vehicleSpots.forEach(s => {
@@ -401,10 +412,10 @@
       const a = this.avatar;
       let vx = 0, vy = 0;
       const k = this.keys;
-      if (k['w'] || k['arrowup'] || k['ㅈ']) vy -= 1;
-      if (k['s'] || k['arrowdown'] || k['ㄴ']) vy += 1;
-      if (k['a'] || k['arrowleft'] || k['ㅁ']) vx -= 1;
-      if (k['d'] || k['arrowright'] || k['ㅇ']) vx += 1;
+      if (k['w'] || k['arrowup']) vy -= 1;
+      if (k['s'] || k['arrowdown']) vy += 1;
+      if (k['a'] || k['arrowleft']) vx -= 1;
+      if (k['d'] || k['arrowright']) vx += 1;
       if (this.joy.active) { vx += this.joy.x * 1.15; vy += this.joy.y * 1.15; }
       const len = Math.hypot(vx, vy);
       if (len > .12) {
@@ -529,12 +540,15 @@
 
     updatePets(dt) {
       const a = this.avatar;
-      const focus = this.vehicle || a;
+      if (this.vehicle) {
+        /* pets ride along: drawVehicle draws them in their seats */
+        this.pets.forEach(p => { p.x = this.vehicle.x; p.y = this.vehicle.y; p.dir = this.vehicle.dir || 1; });
+        return;
+      }
       this.pets.forEach((p, i) => {
         const side = i === 0 ? -1 : i === 1 ? 1 : 0;
         const offX = side * (36 + i * 8), offY = 30 + i * 10;
-        let tx = focus.x + offX, ty = focus.y + offY;
-        if (this.vehicle) { tx = focus.x + offX * .8; ty = focus.y + offY + 10; }
+        const tx = a.x + offX, ty = a.y + offY;
         const dx = tx - p.x, dy = ty - p.y;
         const d = Math.hypot(dx, dy);
         if (d > 46) {
@@ -714,12 +728,19 @@
       v.drive = false;
       v.speed = 0;
       if (v.route) { v.routeT = v.routeT || 0; }
-      let ax = v.x + 34, ay = v.y + 34;
-      if (MV.World.blocked(this.plan, ax, ay, 12)) { ax = v.x - 38; ay = v.y + 26; }
-      if (MV.World.blocked(this.plan, ax, ay, 12)) { ax = v.x; ay = v.y + 44; }
+      /* step out on a free side; the vehicle's own spot is always free, so nobody ends up inside a wall */
+      const spots = [[34, 34], [-38, 26], [0, 44], [34, -26], [-38, -26]];
+      const [ox, oy] = spots.find(o => !MV.World.blocked(this.plan, v.x + o[0], v.y + o[1], 12)) || [0, 0];
+      const ax = v.x + ox, ay = v.y + oy;
       this.avatar.x = ax; this.avatar.y = ay;
       this.avatar.tx = ax; this.avatar.ty = ay;
       this.avatar.hidden = false;
+      this.pets.forEach((p, i) => {
+        const side = i === 0 ? -1 : i === 1 ? 1 : 0;
+        const px = ax + side * 36, py = ay + 14 + i * 8;
+        const free = !MV.World.blocked(this.plan, px, py, 14); /* wider than the pet (8): idle pets drift a little */
+        p.x = free ? px : ax; p.y = free ? py : ay;
+      });
       this.vehicle = null;
       this.cam.tzoom = this.baseZoom();
       this.emit('vehicle', { id: v.id, on: false, test: !!force });
@@ -728,8 +749,9 @@
 
     toggleVehicle() {
       if (this.vehicle) return this.exitVehicle(false);
-      const v = this.nearestVehicle(110);
+      const v = this.nearestVehicle(BOARD_RADIUS);
       if (v) return this.enterVehicle(v);
+      this.emit('vehicleFar', {});
       return false;
     },
 
@@ -791,10 +813,10 @@
       window.addEventListener('keydown', (e) => {
         const tag = (e.target && e.target.tagName) || '';
         if (tag === 'INPUT' || tag === 'TEXTAREA') return;
-        const k = String(e.key || '').toLowerCase();
+        const k = keyName(e);
         if (['arrowup', 'arrowdown', 'arrowleft', 'arrowright', ' '].indexOf(k) >= 0) e.preventDefault();
         this.keys[k] = true;
-        if (k === 'f') this.toggleVehicle();
+        if (k === 'f') { if (!e.repeat) this.toggleVehicle(); }
         else if (k === 'h') this.horn();
         else if (k === 'm') this.emit('mapToggle', {});
         else if (k === 'escape') this.emit('escape', {});
@@ -804,8 +826,7 @@
         }
       });
       window.addEventListener('keyup', (e) => {
-        const k = String(e.key || '').toLowerCase();
-        this.keys[k] = false;
+        this.keys[keyName(e)] = false;
       });
       window.addEventListener('blur', () => { this.keys = {}; this.joy = { x: 0, y: 0, active: false }; });
     },
@@ -819,11 +840,13 @@
         return { x: pt.clientX - r.left, y: pt.clientY - r.top };
       };
       const hit = (p) => {
-        for (let i = this.hot.length - 1; i >= 0; i--) {
-          const h = this.hot[i];
-          if (Math.hypot(p.x - h.sx, p.y - h.sy) <= h.r) return h;
+        const hits = this.hot.filter(h => Math.hypot(p.x - h.sx, p.y - h.sy) <= h.r);
+        const top = hits[hits.length - 1] || null;
+        /* the player, a pet or a passer-by standing in front must not swallow a tap on a vehicle */
+        if (top && !this.vehicle && ['avatar', 'pet', 'npc'].indexOf(top.type) >= 0) {
+          return hits.filter(h => h.type === 'vehicle').pop() || top;
         }
-        return null;
+        return top;
       };
       const toNorm = (p) => {
         const w = this.screenToWorld(p.x, p.y);
@@ -953,7 +976,7 @@
         if (!inView(n.x, n.y, 120)) return;
         list.push({ y: n.y, draw: () => this.drawNpc(ctx, n, info) });
       });
-      this.pets.forEach(p => {
+      if (!this.vehicle) this.pets.forEach(p => {
         if (!inView(p.x, p.y, 120)) return;
         list.push({ y: p.y, draw: () => this.drawPet(ctx, p, info) });
       });
@@ -1767,6 +1790,17 @@
       this.hot.push({ type: 'pet', id: p.id, x: p.x, y: p.y, sx: s.x, sy: s.y - 22, r: 26 });
     },
 
+    /* pets peek out behind the vehicle body; ctx is already at the vehicle and facing its way */
+    drawPassengers(ctx, h, w) {
+      const size = 30;
+      this.pets.forEach((p, i) => {
+        const im = sprite('pet:' + p.id, C().petData(p.id));
+        if (!ready(im)) return;
+        const x = (i - (this.pets.length - 1) / 2) * w * .24;
+        ctx.drawImage(im, x - size * .62, -h * .62 - size * .72, size * 1.24, size * 1.08);
+      });
+    },
+
     drawVehicle(ctx, v, info, driven) {
       const cfg = C().vehicle(v.id) || { scale: 1 };
       const artKey = cfg.sprite || v.id;
@@ -1780,6 +1814,7 @@
       ctx.translate(v.x, v.y - bob);
       ctx.scale(v.dir < 0 ? -1 : 1, 1);
       const w = v.id === 'tram' ? h * 2.1 : h * 1.85;
+      if (driven) this.drawPassengers(ctx, h, w);
       if (ready(im)) ctx.drawImage(im, -w / 2, -h * .92, w, h);
       else { ctx.fillStyle = '#f0a55f'; roundRect(ctx, -w / 2, -h * .7, w, h * .6, 6); ctx.fill(); }
       ctx.restore();

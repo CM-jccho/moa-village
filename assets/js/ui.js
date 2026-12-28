@@ -243,6 +243,7 @@
       sc.on('onMoved', () => { if (this.sheetName === 'decorate') this.openSheet('decorate', this._sheetOpts, true); });
       sc.on('district', (d) => this.showDistrict(d));
       sc.on('vehicle', (v) => this.onVehicle(v));
+      sc.on('vehicleFar', () => this.toast(t('veh.tooFar')));
       sc.on('testdrive:end', () => this.testDriveEnd());
       sc.on('mapToggle', () => this.toggleMap());
       sc.on('frameEnd', () => this.frameTick());
