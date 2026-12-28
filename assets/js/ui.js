@@ -1028,8 +1028,8 @@
       const st = S().state;
       const cr = C().RAPID.creator;
       const creatorHtml = `
-        <div class="creator-card">
-          <div class="cc-glow"></div>
+        <div class="set-card creator-card">
+          <div class="glow"></div>
           <div class="cc-kicker">OFFICIAL BUNDLE · LATPEED</div>
           <h4>${esc(C().setName({ name: cr.name }))} <span class="cc-price">₩${fmt(cr.price)}</span></h4>
           <p class="cc-desc">${esc(t('rapid.creatorDesc'))}</p>
@@ -1077,7 +1077,6 @@
             <button class="btn sm mint" data-act="trialTry">🎟 ${esc(t('rapid.trialTry'))}</button>
           </div>
           <div class="trial">🔑 ${esc(t('rapid.trialTitle'))} — <code>${C().RAPID.trialCode}</code><br><span style="opacity:.8">${esc(t('rapid.trialSub'))}</span></div>
-          <p class="muted tiny" style="margin-top:9px">${esc(t('rapid.configNote'))}</p>
         </div>`;
     },
 

@@ -46,7 +46,7 @@ img{max-width:100%}
 .ico{width:1.5em;height:1.5em;object-fit:contain;flex:none}
 .ico.in{width:1.3em;height:1.3em;vertical-align:-.28em}
 /* a button that starts with an image has another baseline than a text one: line both up */
-.btn{vertical-align:middle}
+.btn{vertical-align:middle;text-decoration:none}
 .modal-ico{text-align:center;font-size:2.2em;line-height:1}
 .modal-ico .ico{display:block;margin:-.25em auto}
 .hidden{display:none !important}
@@ -379,6 +379,15 @@ img{max-width:100%}
 }
 .set-orn .o canvas,.set-orn .o img{width:100%;height:100%;display:block;object-fit:contain;padding:2px}
 .set-note{font-size:.7em;opacity:.62;margin-top:8px;line-height:1.4}
+.creator-card > *:not(.glow){position:relative}
+.cc-kicker{font-size:.66em;font-weight:900;letter-spacing:.12em;color:#ffd166}
+.creator-card h4{flex-wrap:wrap;margin-top:3px}
+.cc-price{color:#ffd166}
+.cc-desc{font-size:.78em;opacity:.82;margin-top:3px;line-height:1.45}
+.cc-actions{display:flex;flex-wrap:wrap;gap:7px}
+.cc-actions .btn{flex:1 1 auto}
+.creator-card .btn.ghost{background:rgba(255,255,255,.12);color:#f6efff}
+.cc-code{font-size:.74em;opacity:.82;margin-top:10px}
 .set-foot{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .set-price{font-weight:800;font-size:.95em}
 .set-price small{display:block;font-size:.66em;opacity:.65;font-weight:600}

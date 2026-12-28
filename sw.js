@@ -1,5 +1,5 @@
 /* MOA Village v2 — app shell cache */
-const CACHE = 'moa-village-v5';
+const CACHE = 'moa-village-v6';
 const ASSETS = [
   './',
   './index.html',
