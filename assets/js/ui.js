@@ -744,6 +744,9 @@
     },
 
     tip(text) {
+      /* never show a guide under an open modal: keep it and show it after the modal closes */
+      if ($('#modal').classList.contains('on')) { this._heldTip = text; return; }
+      this._heldTip = null;
       const el = $('#tip');
       $('#tipText').innerHTML = text;
       el.classList.remove('hide');
@@ -1265,12 +1268,26 @@
     openModal(html) {
       $('#modalCard').innerHTML = html;
       $('#modal').classList.add('on');
+      const tipEl = $('#tip');
+      if (!tipEl.classList.contains('hide')) {
+        this._heldTip = $('#tipText').innerHTML;
+        clearTimeout(this._tipT);
+        tipEl.classList.add('hide');
+      }
       $('#modalScrim').classList.add('on');
     },
     closeModal() {
       $('#modal').classList.remove('on');
       $('#modalScrim').classList.remove('on');
       $('#modalCard').innerHTML = '';
+      if (!this._heldTip) return;
+      /* wait a moment: the first run opens a second modal right after the first one */
+      clearTimeout(this._heldTipT);
+      this._heldTipT = setTimeout(() => {
+        const held = this._heldTip;
+        this._heldTip = null;
+        if (held) this.tip(held);
+      }, 900);
     },
 
     /* ================= clipboard ================= */
@@ -1479,12 +1496,12 @@
     nicknameModal(force) {
       const st = S().state;
       this.openModal(`
-        <div style="text-align:center;font-size:2.2em;line-height:1">${C().village(st.village).emoji}</div>
+        <div class="modal-ico"><img class="ico" src="icons/ui/sled.png" alt=""></div>
         <h3 style="text-align:center;margin-top:6px;letter-spacing:.04em;font-size:1.5em">MOA Village</h3>
         <p class="lead" style="text-align:center">${esc(t('v.' + st.village + '.name'))} · ${esc(t('app.tagline'))}</p>
         <label class="tiny" style="font-weight:800;color:var(--ink-soft)">${esc(t('common.you'))}</label>
         <input id="nickInput" type="text" maxlength="12" value="${esc(st.nickname || '')}" placeholder="MOA" style="width:100%;height:48px;margin-top:6px;border-radius:14px;border:1.5px solid rgba(42,36,56,.14);padding:0 14px;font-family:inherit;font-weight:700;font-size:1em">
-        <button class="btn coral wide" style="margin-top:12px" data-mact="ok">🏡 ${esc(t('nick.start'))}</button>
+        <button class="btn coral wide" style="margin-top:12px" data-mact="ok"><img class="ico" src="icons/ui/house.png" alt=""> ${esc(t('nick.start'))}</button>
         ${force ? '' : `<button class="btn wide ghost" style="margin-top:7px" data-mact="skip">${esc(t('common.close'))}</button>`}
       `);
       const card = $('#modalCard');
@@ -1530,7 +1547,7 @@
         `);
       } else if (kind === 'world') {
         this.openModal(`
-          <div style="text-align:center;font-size:2.2em">${C().village(S().state.village).emoji} 🏎️</div>
+          <div class="modal-ico"><img class="ico" src="icons/ui/sled.png" alt=""></div>
           <h3 style="text-align:center">${esc(t('welcome.worldTitle'))}</h3>
           <p class="lead" style="text-align:center">${esc(t('welcome.worldBody'))}</p>
           <div class="kv"><span>${esc(t('welcome.worldMove'))}</span><b>WASD / Tap</b></div>

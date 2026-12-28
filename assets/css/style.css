@@ -41,6 +41,11 @@ body{
 button{font-family:inherit;font-size:inherit;color:inherit;border:0;background:none;cursor:pointer;padding:0}
 h1,h2,h3,h4,p{margin:0}
 img{max-width:100%}
+/* Korean breaks between words only; zh/ja need the normal rule to wrap at all */
+:lang(ko) body{word-break:keep-all;overflow-wrap:break-word}
+.ico{width:1.5em;height:1.5em;object-fit:contain;flex:none}
+.modal-ico{text-align:center;font-size:2.2em;line-height:1}
+.modal-ico .ico{display:block;margin:-.25em auto}
 .hidden{display:none !important}
 
 .app{position:fixed;inset:0;overflow:hidden;background:#101426}
@@ -154,6 +159,7 @@ img{max-width:100%}
   transition:background .18s var(--ease),transform .18s var(--ease),color .18s;
 }
 .dock-btn .di{font-size:1.28em;line-height:1.15;filter:saturate(1.05)}
+.dock-btn .di .ico{display:block;margin:-.175em auto}
 .dock-btn .dl{font-size:.66em;font-weight:700;letter-spacing:.02em;opacity:.85}
 .dock-btn:hover{background:rgba(255,255,255,.10)}
 .dock-btn.active{background:linear-gradient(180deg,rgba(255,236,200,.22),rgba(255,236,200,.08));color:#fff3d6;box-shadow:inset 0 0 0 1px rgba(255,224,160,.28)}
@@ -780,4 +786,8 @@ body.driving .touch .tbtns{display:none}
   .promo-card{bottom:calc(var(--dock-h) + 214px + env(safe-area-inset-bottom))}
   /* toasts sit under the radar so they never cover the mission bar or the touch buttons */
   .toast-wrap{top:calc(env(safe-area-inset-top) + 168px);bottom:auto;flex-direction:column-reverse}
+}
+@media (max-width:640px){
+  /* the guide bubble sits above the mission bar, never under it */
+  .mission-hud:not([hidden]) ~ .tip{bottom:calc(var(--dock-h) + 226px + env(safe-area-inset-bottom))}
 }
