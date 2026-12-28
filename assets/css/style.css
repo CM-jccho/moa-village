@@ -44,6 +44,9 @@ img{max-width:100%}
 /* Korean breaks between words only; zh/ja need the normal rule to wrap at all */
 :lang(ko) body{word-break:keep-all;overflow-wrap:break-word}
 .ico{width:1.5em;height:1.5em;object-fit:contain;flex:none}
+.ico.in{width:1.3em;height:1.3em;vertical-align:-.28em}
+/* a button that starts with an image has another baseline than a text one: line both up */
+.btn{vertical-align:middle}
 .modal-ico{text-align:center;font-size:2.2em;line-height:1}
 .modal-ico .ico{display:block;margin:-.25em auto}
 .hidden{display:none !important}
@@ -790,4 +793,10 @@ body.driving .touch .tbtns{display:none}
 @media (max-width:640px){
   /* the guide bubble sits above the mission bar, never under it */
   .mission-hud:not([hidden]) ~ .tip{bottom:calc(var(--dock-h) + 226px + env(safe-area-inset-bottom))}
+}
+/* while a modal is open, toasts sit at the top of the screen so they never cover it */
+body.modal-open .toast-wrap{top:calc(8px + env(safe-area-inset-top));bottom:auto;flex-direction:column-reverse}
+@media (max-width:520px){
+  /* the top row has no room for the hype stars once text or coins grow: put them under the trend strip */
+  .stars{position:absolute;left:10px;top:calc(56px + 2.6em + env(safe-area-inset-top))}
 }

@@ -525,7 +525,7 @@
       $('#pcBody').innerHTML = `
         <div class="pc-kicker">${esc(t('preview.kicker'))}</div>
         ${art ? `<img class="pc-thumb" alt="" src="${art}">` : ''}
-        <h4>💎 ${esc(p.setName || '')}</h4>
+        <h4><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(p.setName || '')}</h4>
         <div class="pc-set">${esc(p.perks ? p.perks : perks)}</div>
         <div class="pc-perks">${(set && set.perks || []).slice(0, 3).map(k => '<span>' + esc(t(k)) + '</span>').join('')}</div>
         <div class="pc-actions">
@@ -549,7 +549,7 @@
     /* ================= serial / rapid ================= */
     openSerial(prefill) {
       this.openModal(`
-        <h3>💎 ${esc(t('serial.title'))}</h3>
+        <h3><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('serial.title'))}</h3>
         <p class="lead">${esc(t('serial.sub'))}</p>
         <div class="serial-row">
           <input type="text" id="serIn" autocapitalize="characters" autocomplete="off" placeholder="${esc(t('rapid.placeholder'))}" value="${esc(prefill || '')}">
@@ -557,7 +557,7 @@
         </div>
         <div style="display:flex;gap:7px;margin-top:10px;flex-wrap:wrap">
           <button class="btn sm mint" data-mact="trial">🎟 ${esc(t('rapid.trialTry'))}</button>
-          <a class="btn sm ghost" href="${RAPID_URL}" target="_blank" rel="noopener">💎 ${esc(t('rapid.creatorShort'))} ↗</a>
+          <a class="btn sm ghost" href="${RAPID_URL}" target="_blank" rel="noopener"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('rapid.creatorShort'))} ↗</a>
         </div>
         <div class="trial" style="margin-top:12px">🔑 ${esc(t('rapid.trialTitle'))} — <code>${C().RAPID.trialCode}</code><br><span style="opacity:.8">${esc(t('rapid.trialSub'))}</span></div>
         <button class="btn wide ghost" style="margin-top:10px" data-mact="close">${esc(t('common.close'))}</button>
@@ -606,10 +606,10 @@
         <p class="muted tiny">${esc(t('showroom.note'))}</p>
         <div class="modal-actions" style="flex-wrap:wrap">
           <button class="btn sm gold" data-mact="testcar">🏎 ${esc(t('showroom.testCar'))}</button>
-          <button class="btn sm mint" data-mact="testsleigh">🛷 ${esc(t('showroom.testSleigh'))}</button>
+          <button class="btn sm mint" data-mact="testsleigh"><img class="ico in" src="icons/ui/sled.png" alt=""> ${esc(t('showroom.testSleigh'))}</button>
         </div>
-        <div class="modal-actions" style="margin-top:8px">
-          <a class="btn sm" href="${RAPID_URL}" target="_blank" rel="noopener">💎 ${esc(t('showroom.browse'))}</a>
+        <div class="modal-actions" style="margin-top:8px;flex-wrap:wrap">
+          <a class="btn sm" href="${RAPID_URL}" target="_blank" rel="noopener"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('showroom.browse'))}</a>
           <button class="btn sm ghost" data-mact="serial">🔑 ${esc(t('showroom.serial'))}</button>
         </div>
         <button class="btn wide ghost" style="margin-top:8px" data-mact="close">${esc(t('common.close'))}</button>
@@ -635,7 +635,7 @@
         <p class="lead" style="text-align:center">${esc(t('testdrive.body'))}</p>
         <div class="pc-perks" style="justify-content:center">${['perk.supercar', 'perk.sleigh', 'perk.coins2'].map(k => '<span>' + esc(t(k)) + '</span>').join('')}</div>
         <div class="modal-actions">
-          <a class="btn coral" href="${RAPID_URL}" target="_blank" rel="noopener" style="flex:1">💎 ${esc(t('testdrive.unlock'))}</a>
+          <a class="btn coral" href="${RAPID_URL}" target="_blank" rel="noopener" style="flex:1"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('testdrive.unlock'))}</a>
           <button class="btn ghost" data-mact="keep" style="flex:1">${esc(t('testdrive.keep'))}</button>
         </div>
       `);
@@ -653,7 +653,7 @@
         <div class="kv"><span>${esc(t('profile.missions'))}</span><b>${fmt(st.missionsDone)}</b></div>
         <div class="kv"><span>${esc(t('profile.vip'))}</span><b>${st.vip ? 'ON ×2' : '—'}</b></div>
         <div class="modal-actions" style="margin-top:12px">
-          <a class="btn sm gold" href="${RAPID_URL}" target="_blank" rel="noopener">💎 ${esc(t('rapid.title'))}</a>
+          <a class="btn sm gold" href="${RAPID_URL}" target="_blank" rel="noopener"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('rapid.title'))}</a>
           <button class="btn sm ghost" data-mact="close">${esc(t('common.close'))}</button>
         </div>
       `);
@@ -865,7 +865,7 @@
             : o.rarity === 'rare' ? `<span class="pill rare">${esc(t('rarity.rare'))}</span>` : '';
           const trendBadge = isTrend ? `<span class="pill trend">🔥 ${esc(t('shop.trendBadge'))}</span>` : '';
           const priceHtml = locked
-            ? `<span class="locked-price" style="color:#8a6bbf">💎 ${esc(t('shop.rapidOnly'))}</span>`
+            ? `<span class="locked-price" style="color:#8a6bbf"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('shop.rapidOnly'))}</span>`
             : `<span>🪙 ${fmt(price)}</span>${disc ? `<del>${fmt(o.price)}</del>` : ''}`;
           return `<button class="item-card ${locked ? 'locked' : ''}" data-act="buy" data-id="${o.id}">
             ${own > 0 ? `<span class="own">${esc(t('shop.owned'))} ×${own}</span>` : ''}
@@ -886,7 +886,7 @@
             return `<div class="item-card">
               <div class="thumb"><img alt="" src="${C().petData(p.id)}" class="spr"></div>
               <div class="nm">${esc(MV.I18n.petName(p.id))}</div>
-              <div class="pr">${owned ? (active ? `<span class="free">${esc(t('shop.ownedOn'))}</span>` : `<span class="muted">${esc(t('shop.owned'))}</span>`) : rapidOnly ? `<span style="color:#8a6bbf">💎 ${esc(t('shop.rapidOnly'))}</span>` : `<span>🪙 ${fmt(price)}</span>`}</div>
+              <div class="pr">${owned ? (active ? `<span class="free">${esc(t('shop.ownedOn'))}</span>` : `<span class="muted">${esc(t('shop.owned'))}</span>`) : rapidOnly ? `<span style="color:#8a6bbf"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('shop.rapidOnly'))}</span>` : `<span>🪙 ${fmt(price)}</span>`}</div>
               <div style="margin-top:6px">${owned
                 ? `<button class="btn sm ${active ? 'ghost' : 'mint'} wide" data-act="togglePet" data-id="${p.id}">${esc(active ? t('shop.turnOff') : t('shop.turnOn'))}</button>`
                 : rapidOnly ? `<button class="btn sm gold wide" data-act="openRapid">${esc(t('rapid.title'))}</button>`
@@ -905,7 +905,7 @@
             return `<div class="item-card">
               <div class="thumb"><img alt="" src="${C().rideData(r.id)}" class="spr"></div>
               <div class="nm">${esc(MV.I18n.rideName(r.id))}</div>
-              <div class="pr">${owned ? (active ? `<span class="free">${esc(t('shop.ownedOn'))}</span>` : `<span class="muted">${esc(t('shop.owned'))}</span>`) : rapidOnly ? `<span style="color:#8a6bbf">💎 ${esc(t('shop.rapidOnly'))}</span>` : `<span>🪙 ${fmt(price)}</span>`}</div>
+              <div class="pr">${owned ? (active ? `<span class="free">${esc(t('shop.ownedOn'))}</span>` : `<span class="muted">${esc(t('shop.owned'))}</span>`) : rapidOnly ? `<span style="color:#8a6bbf"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('shop.rapidOnly'))}</span>` : `<span>🪙 ${fmt(price)}</span>`}</div>
               <div style="margin-top:6px">${owned
                 ? `<button class="btn sm ${active ? 'ghost' : 'mint'} wide" data-act="toggleRide" data-id="${r.id}">${esc(active ? t('shop.turnOff') : t('shop.turnOn'))}</button>`
                 : rapidOnly ? `<button class="btn sm gold wide" data-act="openRapid">${esc(t('rapid.title'))}</button>`
@@ -915,7 +915,7 @@
       }
 
       html += `<div class="section"><button class="btn ghost wide" data-act="showroom">🏎 ${esc(t('showroom.title'))} →</button></div>`;
-      html += `<div class="section"><a class="btn gold wide" href="${RAPID_URL}" target="_blank" rel="noopener">💎 ${esc(t('rapid.creatorShort'))} ↗</a></div>`;
+      html += `<div class="section"><a class="btn gold wide" href="${RAPID_URL}" target="_blank" rel="noopener"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('rapid.creatorShort'))} ↗</a></div>`;
       return html;
     },
 
@@ -972,7 +972,7 @@
       let coopHtml = '';
       if (!c) {
         coopHtml = `<p class="muted tiny">${esc(t('friends.coopNone'))}</p>
-          <button class="btn coral wide" style="margin-top:10px" data-act="coopStart">🤝 ${esc(t('friends.coopJoin'))}</button>`;
+          <button class="btn coral wide" style="margin-top:10px" data-act="coopStart"><img class="ico in" src="icons/ui/friends.png" alt=""> ${esc(t('friends.coopJoin'))}</button>`;
       } else {
         const pct = Math.min(100, Math.round(c.joined / c.max * 100));
         const remain = Math.max(0, c.max - c.joined);
@@ -989,7 +989,7 @@
             ${c.joined < c.max ? `<button class="btn sm mint" data-act="coopSim">+ ${esc(t('friends.coopSim'))}</button>` : ''}
           </div>
           ${c.unlocked ? `<div class="coop-rapid">
-            <b>💎 ${esc(t('friends.rapidTitle'))}</b>
+            <b><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('friends.rapidTitle'))}</b>
             <span>${esc(t('friends.rapidBanner'))}</span>
             <div style="display:flex;gap:7px;margin-top:8px;flex-wrap:wrap">
               <a class="btn sm gold" href="${RAPID_URL}" target="_blank" rel="noopener">${esc(t('rapid.creatorShort'))} ↗</a>
@@ -1015,7 +1015,7 @@
         </div>
 
         <div class="section card" style="padding:13px">
-          <div class="section-title" style="margin-bottom:2px"><h3>🤝 ${esc(t('friends.coopTitle'))}</h3>${c && c.unlocked ? `<span class="coop-badge">40%</span>` : ''}</div>
+          <div class="section-title" style="margin-bottom:2px"><h3><img class="ico in" src="icons/ui/friends.png" alt=""> ${esc(t('friends.coopTitle'))}</h3>${c && c.unlocked ? `<span class="coop-badge">40%</span>` : ''}</div>
           <p class="muted tiny">${esc(t('friends.coopSub'))}</p>
           <div style="margin-top:9px">${coopHtml}</div>
         </div>
@@ -1034,7 +1034,7 @@
           <p class="cc-desc">${esc(t('rapid.creatorDesc'))}</p>
           <div class="pc-perks">${cr.perks.map(k => '<span>' + esc(t(k)) + '</span>').join('')}</div>
           <div class="cc-actions">
-            <a class="btn gold" href="${cr.url}" target="_blank" rel="noopener">💎 ${esc(t('rapid.creatorBuy'))} ↗</a>
+            <a class="btn gold" href="${cr.url}" target="_blank" rel="noopener"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('rapid.creatorBuy'))} ↗</a>
             <button class="btn ghost" data-act="serialOpen">🔑 ${esc(t('rapid.enterCode'))}</button>
           </div>
           <div class="cc-code">🔑 ${esc(t('rapid.bundleCode'))} <code>${cr.code}</code></div>
@@ -1051,7 +1051,7 @@
           (set.rides || []).map(id => `<span class="o ride" title="${esc(MV.I18n.rideName(id))}"><img alt="" src="${C().rideData(id)}" class="spr"></span>`).join('');
         return `<div class="set-card">
           <div class="glow" style="background:${set.glow}"></div>
-          <h4>💎 ${esc(C().setName(set))} ${owned ? `<span class="pill">${esc(t('rapid.owned'))}</span>` : ''}</h4>
+          <h4><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(C().setName(set))} ${owned ? `<span class="pill">${esc(t('rapid.owned'))}</span>` : ''}</h4>
           <div class="set-desc">${esc(C().setDesc(set))}</div>
           <div class="set-orn">${thumbs}</div>
           <div class="pc-perks">${(set.perks || []).map(k => '<span>' + esc(t(k)) + '</span>').join('')}</div>
@@ -1240,7 +1240,7 @@
       const o = C().orn(p.id);
       this.openModal(`
         <h3>${esc(MV.I18n.itemName(p.id))}</h3>
-        <p class="lead">${esc(t('rarity.' + o.rarity))} ${o.rarity === 'limited' ? '💎' : ''}</p>
+        <p class="lead">${esc(t('rarity.' + o.rarity))} ${o.rarity === 'limited' ? '<img class="ico in" src="icons/ui/gem.png" alt="">' : ''}</p>
         <div style="display:flex;justify-content:center;margin:2px 0 6px">
           <img alt="" src="${C().spriteData(o.art)}" style="width:96px;height:120px;object-fit:contain">
         </div>
@@ -1268,6 +1268,7 @@
     openModal(html) {
       $('#modalCard').innerHTML = html;
       $('#modal').classList.add('on');
+      document.body.classList.add('modal-open');
       const tipEl = $('#tip');
       if (!tipEl.classList.contains('hide')) {
         this._heldTip = $('#tipText').innerHTML;
@@ -1278,6 +1279,7 @@
     },
     closeModal() {
       $('#modal').classList.remove('on');
+      document.body.classList.remove('modal-open');
       $('#modalScrim').classList.remove('on');
       $('#modalCard').innerHTML = '';
       if (!this._heldTip) return;
@@ -1496,7 +1498,7 @@
     nicknameModal(force) {
       const st = S().state;
       this.openModal(`
-        <div class="modal-ico"><img class="ico" src="icons/ui/sled.png" alt=""></div>
+        <div class="modal-ico"><img class="ico" src="icons/ui/sled.png" srcset="icons/ui/sled.png 1x, icons/ui/sled@2x.png 2x" alt=""></div>
         <h3 style="text-align:center;margin-top:6px;letter-spacing:.04em;font-size:1.5em">MOA Village</h3>
         <p class="lead" style="text-align:center">${esc(t('v.' + st.village + '.name'))} · ${esc(t('app.tagline'))}</p>
         <label class="tiny" style="font-weight:800;color:var(--ink-soft)">${esc(t('common.you'))}</label>
@@ -1537,7 +1539,7 @@
         `);
       } else if (kind === 'coop') {
         this.openModal(`
-          <div style="text-align:center;font-size:2.4em">🤝</div>
+          <div class="modal-ico"><img class="ico" src="icons/ui/friends.png" srcset="icons/ui/friends.png 1x, icons/ui/friends@2x.png 2x" alt=""></div>
           <h3 style="text-align:center">${esc(t('welcome.coopTitle'))}</h3>
           <p class="lead" style="text-align:center">${esc(t('welcome.coopBody'))}</p>
           <div class="modal-actions">
@@ -1547,7 +1549,7 @@
         `);
       } else if (kind === 'world') {
         this.openModal(`
-          <div class="modal-ico"><img class="ico" src="icons/ui/sled.png" alt=""></div>
+          <div class="modal-ico"><img class="ico" src="icons/ui/sled.png" srcset="icons/ui/sled.png 1x, icons/ui/sled@2x.png 2x" alt=""></div>
           <h3 style="text-align:center">${esc(t('welcome.worldTitle'))}</h3>
           <p class="lead" style="text-align:center">${esc(t('welcome.worldBody'))}</p>
           <div class="kv"><span>${esc(t('welcome.worldMove'))}</span><b>WASD / Tap</b></div>
