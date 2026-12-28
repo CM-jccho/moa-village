@@ -787,3 +787,7 @@ body.driving .touch .tbtns{display:none}
   /* toasts sit under the radar so they never cover the mission bar or the touch buttons */
   .toast-wrap{top:calc(env(safe-area-inset-top) + 168px);bottom:auto;flex-direction:column-reverse}
 }
+@media (max-width:640px){
+  /* the guide bubble sits above the mission bar, never under it */
+  .mission-hud:not([hidden]) ~ .tip{bottom:calc(var(--dock-h) + 226px + env(safe-area-inset-bottom))}
+}
