@@ -226,6 +226,12 @@
       });
     },
 
+    /* called every frame while a vehicle runs above 66% of its top speed */
+    onSpeed(dt, ratio) {
+      this.idleTime = 0;
+      this.hype = clamp(this.hype + dt * .05 * ratio, 0, 5);
+    },
+
     updateFestival(dt) {
       const f = this.fest;
       if (!f) return;
