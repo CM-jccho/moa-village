@@ -1,46 +1,44 @@
 {
-  "generated_at": "2026-12-27T20:36:35Z",
-  "hour_label": "2026-12-28T05",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2026-12-28T00:58:39Z",
+  "hour_label": "2026-12-28T09",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "재판",
-    "프리미어리그",
-    "크리스털 팰리스 대 아스널",
-    "코번트리 시티 fc 대 첼시",
-    "맨유"
+    "장례",
+    "관광객",
+    "투자",
+    "삼성증권",
+    "갑질"
   ],
-  "keywords": [
-    "코번트리 시티 fc 대 첼시"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "pine",
-      "score": 98,
-      "tag": "feed"
+      "id": "windmill",
+      "score": 84,
+      "tag": "rotation"
     },
     {
-      "id": "star",
-      "score": 95,
-      "tag": "feed"
+      "id": "kite",
+      "score": 78,
+      "tag": "rotation"
     },
     {
-      "id": "gbell",
-      "score": 92,
-      "tag": "feed"
+      "id": "snowglobe",
+      "score": 72,
+      "tag": "rotation"
     },
     {
-      "id": "well",
+      "id": "flower",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "boot",
+      "id": "star",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "aurora",
+      "id": "gate",
       "score": 55,
       "tag": "rotation"
     }
