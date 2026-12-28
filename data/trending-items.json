@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-28T00:58:39Z",
-  "hour_label": "2026-12-28T09",
+  "generated_at": "2026-12-28T07:59:41Z",
+  "hour_label": "2026-12-28T16",
   "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "장례",
-    "관광객",
-    "투자",
-    "삼성증권",
-    "갑질"
+    "걸스데이",
+    "유재환",
+    "elle",
+    "이소정",
+    "전쟁"
   ],
   "keywords": [],
   "items": [
     {
-      "id": "windmill",
+      "id": "bench",
       "score": 84,
       "tag": "rotation"
     },
@@ -23,22 +23,22 @@
       "tag": "rotation"
     },
     {
-      "id": "snowglobe",
+      "id": "flower",
       "score": 72,
       "tag": "rotation"
     },
     {
-      "id": "flower",
+      "id": "fence",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "star",
+      "id": "gift",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "gate",
+      "id": "wreath",
       "score": 55,
       "tag": "rotation"
     }
