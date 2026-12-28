@@ -1,44 +1,47 @@
 {
-  "generated_at": "2026-12-28T07:59:41Z",
-  "hour_label": "2026-12-28T16",
-  "source": "rotation",
+  "generated_at": "2026-12-28T18:56:35Z",
+  "hour_label": "2026-12-29T03",
+  "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "걸스데이",
-    "유재환",
-    "elle",
-    "이소정",
-    "전쟁"
+    "전라남도",
+    "롯데그룹",
+    "삼성",
+    "옥주현",
+    "달 착륙"
   ],
-  "keywords": [],
+  "keywords": [
+    "달 착륙",
+    "golden knights vs wild"
+  ],
   "items": [
     {
-      "id": "bench",
-      "score": 84,
-      "tag": "rotation"
+      "id": "gate",
+      "score": 98,
+      "tag": "feed"
     },
     {
-      "id": "kite",
-      "score": 78,
-      "tag": "rotation"
+      "id": "lamp",
+      "score": 98,
+      "tag": "feed"
     },
     {
-      "id": "flower",
-      "score": 72,
-      "tag": "rotation"
+      "id": "aurora",
+      "score": 92,
+      "tag": "feed"
     },
     {
-      "id": "fence",
+      "id": "gbell",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "gift",
+      "id": "fox",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "wreath",
+      "id": "snowglobe",
       "score": 55,
       "tag": "rotation"
     }
