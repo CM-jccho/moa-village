@@ -38,6 +38,7 @@
     const gift = params.get('gift');
     const ref = params.get('ref');
     const coop = params.get('coop');
+    const code = (params.get('code') || '').trim().slice(0, 40);
 
     if (gift) {
       const payload = Store.decodeGift(gift);
@@ -66,8 +67,16 @@
     }
 
     // first run nickname
-    if (!Store.state.nickname && Store.state.seenWelcome.indexOf('nick') < 0 && !gift) {
+    if (!Store.state.nickname && Store.state.seenWelcome.indexOf('nick') < 0 && !gift && !code) {
       setTimeout(() => UI.nicknameModal(false), 520);
+    }
+
+    /* back from the store: ?code=MOA-XXXX-2026 opens the code field already filled in */
+    if (code) {
+      params.delete('code');
+      const rest = params.toString();
+      history.replaceState(null, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+      setTimeout(() => UI.openSerial(code), 900);
     }
 
     UI.loadTrend();
