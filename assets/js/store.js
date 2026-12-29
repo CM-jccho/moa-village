@@ -349,7 +349,8 @@
     redeem(code) {
       const r = C().RAPID.byCode(code);
       if (!r) return { ok: false, reason: 'invalid' };
-      const key = String(code).trim().toUpperCase();
+      /* same clean-up as byCode, so a code typed with spaces cannot be used twice */
+      const key = String(code).toUpperCase().replace(/\s+/g, '');
       if (this.state.serials.indexOf(key) >= 0) return { ok: false, reason: 'already' };
       this.state.serials.push(key);
       const items = (r.items || []).slice();
@@ -373,7 +374,7 @@
       this.emit('pet', {}); this.emit('ride', {});
       return {
         ok: true, items, pets, rides, set: r.set || null, trial: !!r.trial, creator: !!r.creator,
-        perks: r.perks || [], url: r.url || null,
+        perks: r.perks || [],
         name: r.set ? C().setName(r.set) : null
       };
     },

@@ -221,8 +221,7 @@
       const item = set.items[0];
       this.emit('preview', {
         key, set: set.id, item,
-        setName: C().setName(set), url: C().RAPID.creator.url,
-        price: set.price
+        setName: C().setName(set)
       });
     },
 

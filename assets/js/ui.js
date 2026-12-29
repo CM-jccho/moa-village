@@ -1,11 +1,10 @@
-/* MOA Village v2 — UI: HUD, radar, world missions, shop, decorate, friends, Rapid */
+/* MOA Village v2 — UI: HUD, radar, world missions, shop, decorate, friends, rare sets */
 (function () {
   'use strict';
   window.MV = window.MV || {};
   const C = () => MV.Catalog;
   const S = () => MV.Store;
   const t = (k, v) => MV.t(k, v);
-  const RAPID_URL = 'https://www.latpeed.com/products/VTtxq';
 
   const $ = (sel) => document.querySelector(sel);
   const $$ = (sel) => Array.prototype.slice.call(document.querySelectorAll(sel));
@@ -166,7 +165,9 @@
       S().on((type, data) => {
         this.updateHud();
         if (type === 'coins' || type === 'buy' || type === 'inventory' || type === 'friend' || type === 'coop' || type === 'giftSent' || type === 'xp') {
-          if (this.sheetName) this.openSheet(this.sheetName, this._sheetOpts, true);
+          /* never redraw over a half-typed code */
+          const typing = $('#sheetBody .code-form input');
+          if (this.sheetName && !(typing && typing.value)) this.openSheet(this.sheetName, this._sheetOpts, true);
         }
         if (type === 'village') { this.scene.setVillage(C().village(data.id)); this.updateVillageChip(); }
         if (type === 'villageUnlock') { this.updateHud(); }
@@ -377,6 +378,7 @@
       $('#pcClose').addEventListener('click', () => this.hidePromo());
       $('#promoCard').addEventListener('click', (e) => {
         if (e.target.closest('[data-pc="keep"]')) this.hidePromo();
+        if (e.target.closest('[data-pc="sets"]')) { this.hidePromo(); this.openSheet('rapid'); }
       });
 
       /* full map click → ping */
@@ -530,7 +532,7 @@
         <div class="pc-set">${esc(p.perks ? p.perks : perks)}</div>
         <div class="pc-perks">${(set && set.perks || []).slice(0, 3).map(k => '<span>' + esc(t(k)) + '</span>').join('')}</div>
         <div class="pc-actions">
-          <a class="btn gold" href="${esc(p.url || RAPID_URL)}" target="_blank" rel="noopener">${esc(t('preview.view'))}</a>
+          <button class="btn gold" data-pc="sets">${esc(t('preview.view'))}</button>
           <button class="btn ghost" data-pc="keep">${esc(t('preview.keep'))}</button>
         </div>`;
       el.hidden = false;
@@ -548,45 +550,66 @@
     },
 
     /* ================= serial / rapid ================= */
-    openSerial(prefill) {
+    /* one code field + confirm button + result line, used by the rare sheet and the gem button */
+    codeForm() {
+      return `<form class="code-form" novalidate>
+          <div class="serial-row">
+            <input type="text" autocapitalize="characters" autocomplete="off" spellcheck="false" enterkeyhint="done" aria-label="${esc(t('rapid.serialTitle'))}" placeholder="${esc(t('rapid.placeholder'))}">
+            <button class="btn sm coral" type="submit">${esc(t('rapid.unlock'))}</button>
+          </div>
+          <p class="code-msg" role="alert"></p>
+        </form>`;
+    },
+    bindCodeForm(root, onOk) {
+      const form = root.querySelector('.code-form');
+      const input = form.querySelector('input'), msg = form.querySelector('.code-msg');
+      input.addEventListener('input', () => { msg.textContent = ''; });
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const code = input.value.trim();
+        const r = code ? S().redeem(code) : { ok: false, reason: 'empty' };
+        if (r.ok) { onOk(r); return; }
+        msg.textContent = t(r.reason === 'empty' ? 'rapid.empty' : r.reason === 'already' ? 'rapid.already' : 'rapid.invalid');
+        input.focus();
+      });
+      return input;
+    },
+    codeReward(r) {
+      this.confetti(60);
+      this.parcel();
+      const names = r.items.map(i => MV.I18n.itemName(i))
+        .concat((r.pets || []).map(i => MV.I18n.petName(i)))
+        .concat((r.rides || []).map(i => MV.I18n.rideName(i))).join(', ');
+      this.toast(r.creator ? t('rapid.creatorOk') : r.trial ? t('gift.claimed', { name: names }) : t('rapid.success', { name: r.name || names }), 3400);
+      this.scene.spawnVehicles();
+      this.scene.syncPets(false);
+      this.updateHud();
+    },
+    /* code: optional, filled in from a ?code= link so the player only has to confirm */
+    openSerial(code) {
       this.openModal(`
         <h3><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('serial.title'))}</h3>
         <p class="lead">${esc(t('serial.sub'))}</p>
-        <div class="serial-row">
-          <input type="text" id="serIn" autocapitalize="characters" autocomplete="off" placeholder="${esc(t('rapid.placeholder'))}" value="${esc(prefill || '')}">
-          <button class="btn sm coral" data-mact="redeem">${esc(t('rapid.unlock'))}</button>
-        </div>
+        ${this.codeForm()}
         <div style="display:flex;gap:7px;margin-top:10px;flex-wrap:wrap">
           <button class="btn sm mint" data-mact="trial">🎟 ${esc(t('rapid.trialTry'))}</button>
-          <a class="btn sm ghost" href="${RAPID_URL}" target="_blank" rel="noopener"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('rapid.creatorShort'))} ↗</a>
         </div>
         <div class="trial" style="margin-top:12px">🔑 ${esc(t('rapid.trialTitle'))} — <code>${C().RAPID.trialCode}</code><br><span style="opacity:.8">${esc(t('rapid.trialSub'))}</span></div>
         <button class="btn wide ghost" style="margin-top:10px" data-mact="close">${esc(t('common.close'))}</button>
       `);
       const card = $('#modalCard');
-      const input = card.querySelector('#serIn');
-      const doRedeem = (code) => {
-        const r = S().redeem(code);
-        if (!r.ok) { this.toast(r.reason === 'already' ? t('rapid.already') : t('rapid.invalid')); return; }
+      const done = (r) => {
         this.closeModal();
-        this.confetti(60);
-        this.parcel();
-        const names = r.items.map(i => MV.I18n.itemName(i))
-          .concat((r.pets || []).map(i => MV.I18n.petName(i)))
-          .concat((r.rides || []).map(i => MV.I18n.rideName(i))).join(', ');
-        this.toast(r.creator ? t('rapid.creatorOk') : r.trial ? t('gift.claimed', { name: names }) : t('rapid.success', { name: r.name || names }), 3400);
-        this.scene.spawnVehicles();
-        this.scene.syncPets(false);
-        this.updateHud();
+        this.codeReward(r);
         setTimeout(() => { if (this.sheetName) this.openSheet(this.sheetName, this._sheetOpts, true); }, 300);
       };
-      card.querySelector('[data-mact="redeem"]').addEventListener('click', () => {
-        const code = (input.value || '').trim();
-        if (!code) return;
-        doRedeem(code);
+      const input = this.bindCodeForm(card, done);
+      input.value = code || '';
+      input.focus();
+      card.querySelector('[data-mact="trial"]').addEventListener('click', () => {
+        const r = S().redeem(C().RAPID.trialCode);
+        if (r.ok) done(r); else card.querySelector('.code-msg').textContent = t('rapid.already');
       });
-      input.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); doRedeem((input.value || '').trim()); } });
-      card.querySelector('[data-mact="trial"]').addEventListener('click', () => doRedeem(C().RAPID.trialCode));
       card.querySelector('[data-mact="close"]').addEventListener('click', () => this.closeModal());
     },
 
@@ -610,7 +633,6 @@
           <button class="btn sm mint" data-mact="testsleigh"><img class="ico in" src="icons/ui/sled.png" alt=""> ${esc(t('showroom.testSleigh'))}</button>
         </div>
         <div class="modal-actions" style="margin-top:8px;flex-wrap:wrap">
-          <a class="btn sm" href="${RAPID_URL}" target="_blank" rel="noopener"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('showroom.browse'))}</a>
           <button class="btn sm ghost" data-mact="serial">🔑 ${esc(t('showroom.serial'))}</button>
         </div>
         <button class="btn wide ghost" style="margin-top:8px" data-mact="close">${esc(t('common.close'))}</button>
@@ -636,11 +658,12 @@
         <p class="lead" style="text-align:center">${esc(t('testdrive.body'))}</p>
         <div class="pc-perks" style="justify-content:center">${['perk.supercar', 'perk.sleigh', 'perk.coins2'].map(k => '<span>' + esc(t(k)) + '</span>').join('')}</div>
         <div class="modal-actions">
-          <a class="btn coral" href="${RAPID_URL}" target="_blank" rel="noopener" style="flex:1"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('testdrive.unlock'))}</a>
+          <button class="btn coral" data-mact="serial" style="flex:1">🔑 ${esc(t('showroom.serial'))}</button>
           <button class="btn ghost" data-mact="keep" style="flex:1">${esc(t('testdrive.keep'))}</button>
         </div>
       `);
       const card = $('#modalCard');
+      card.querySelector('[data-mact="serial"]').addEventListener('click', () => this.openSerial());
       card.querySelector('[data-mact="keep"]').addEventListener('click', () => this.closeModal());
     },
 
@@ -654,10 +677,11 @@
         <div class="kv"><span>${esc(t('profile.missions'))}</span><b>${fmt(st.missionsDone)}</b></div>
         <div class="kv"><span>${esc(t('profile.vip'))}</span><b>${st.vip ? 'ON ×2' : '—'}</b></div>
         <div class="modal-actions" style="margin-top:12px">
-          <a class="btn sm gold" href="${RAPID_URL}" target="_blank" rel="noopener"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('rapid.title'))}</a>
+          <button class="btn sm gold" data-mact="sets"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('rapid.title'))}</button>
           <button class="btn sm ghost" data-mact="close">${esc(t('common.close'))}</button>
         </div>
       `);
+      $('#modalCard').querySelector('[data-mact="sets"]').addEventListener('click', () => { this.closeModal(); this.openSheet('rapid'); });
       $('#modalCard').querySelector('[data-mact="close"]').addEventListener('click', () => this.closeModal());
     },
 
@@ -916,7 +940,6 @@
       }
 
       html += `<div class="section"><button class="btn ghost wide" data-act="showroom">🏎 ${esc(t('showroom.title'))} →</button></div>`;
-      html += `<div class="section"><a class="btn gold wide" href="${RAPID_URL}" target="_blank" rel="noopener"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('rapid.creatorShort'))} ↗</a></div>`;
       return html;
     },
 
@@ -988,15 +1011,7 @@
           <div style="display:flex;gap:7px;margin-top:9px;flex-wrap:wrap">
             <button class="btn sm ghost" data-act="copyCoop">🔗 ${esc(t('friends.coopLink'))}</button>
             ${c.joined < c.max ? `<button class="btn sm mint" data-act="coopSim">+ ${esc(t('friends.coopSim'))}</button>` : ''}
-          </div>
-          ${c.unlocked ? `<div class="coop-rapid">
-            <b><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('friends.rapidTitle'))}</b>
-            <span>${esc(t('friends.rapidBanner'))}</span>
-            <div style="display:flex;gap:7px;margin-top:8px;flex-wrap:wrap">
-              <a class="btn sm gold" href="${RAPID_URL}" target="_blank" rel="noopener">${esc(t('rapid.creatorShort'))} ↗</a>
-              <button class="btn sm ghost" data-act="serialOpen">🔑 ${esc(t('rapid.serialTitle'))}</button>
-            </div>
-          </div>` : ''}`;
+          </div>`;
       }
 
       return `
@@ -1028,16 +1043,11 @@
       const st = S().state;
       const cr = C().RAPID.creator;
       const creatorHtml = `
-        <div class="creator-card">
-          <div class="cc-glow"></div>
-          <div class="cc-kicker">OFFICIAL BUNDLE · LATPEED</div>
-          <h4>${esc(C().setName({ name: cr.name }))} <span class="cc-price">₩${fmt(cr.price)}</span></h4>
+        <div class="set-card creator-card">
+          <div class="glow"></div>
+          <h4><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(C().setName({ name: cr.name }))}</h4>
           <p class="cc-desc">${esc(t('rapid.creatorDesc'))}</p>
           <div class="pc-perks">${cr.perks.map(k => '<span>' + esc(t(k)) + '</span>').join('')}</div>
-          <div class="cc-actions">
-            <a class="btn gold" href="${cr.url}" target="_blank" rel="noopener"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('rapid.creatorBuy'))} ↗</a>
-            <button class="btn ghost" data-act="serialOpen">🔑 ${esc(t('rapid.enterCode'))}</button>
-          </div>
           <div class="cc-code">🔑 ${esc(t('rapid.bundleCode'))} <code>${cr.code}</code></div>
         </div>`;
 
@@ -1056,29 +1066,20 @@
           <div class="set-desc">${esc(C().setDesc(set))}</div>
           <div class="set-orn">${thumbs}</div>
           <div class="pc-perks">${(set.perks || []).map(k => '<span>' + esc(t(k)) + '</span>').join('')}</div>
-          <div class="set-foot">
-            <span class="set-price">₩${fmt(set.price)}<small>Rapid</small></span>
-            <a class="btn sm gold" href="${set.buyUrl}" target="_blank" rel="noopener">${esc(t('rapid.buy'))} ↗</a>
-          </div>
-          <div class="set-note">🔑 ${esc(t('rapid.serialSub'))}</div>
         </div>`;
       }).join('');
 
-      return `${creatorHtml}
-        ${sets}
-        <div class="section card" style="padding:13px">
-          <div class="section-title" style="margin-bottom:2px"><h3>${esc(t('rapid.serialTitle'))}</h3></div>
+      return `<div class="card code-card">
+          <h3>${esc(t('rapid.serialTitle'))}</h3>
           <p class="muted tiny">${esc(t('rapid.serialSub'))}</p>
-          <div class="serial-row">
-            <input type="text" id="serialInput" autocapitalize="characters" autocomplete="off" placeholder="${esc(t('rapid.placeholder'))}">
-            <button class="btn sm coral" data-act="redeem">${esc(t('rapid.unlock'))}</button>
-          </div>
+          ${this.codeForm()}
           <div style="display:flex;gap:7px;margin-top:8px;flex-wrap:wrap">
             <button class="btn sm mint" data-act="trialTry">🎟 ${esc(t('rapid.trialTry'))}</button>
           </div>
           <div class="trial">🔑 ${esc(t('rapid.trialTitle'))} — <code>${C().RAPID.trialCode}</code><br><span style="opacity:.8">${esc(t('rapid.trialSub'))}</span></div>
-          <p class="muted tiny" style="margin-top:9px">${esc(t('rapid.configNote'))}</p>
-        </div>`;
+        </div>
+        ${creatorHtml}
+        ${sets}`;
     },
 
     /* ---------- panel actions ---------- */
@@ -1092,8 +1093,11 @@
         });
       });
       if (name === 'rapid') {
-        const inp = body.querySelector('#serialInput');
-        if (inp) inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') this.panelAction('redeem', inp, name); });
+        this.bindCodeForm(body, (r) => {
+          this.closeSheet();
+          this.codeReward(r);
+          setTimeout(() => this.openSheet('decorate'), 900);
+        });
       }
     },
 
@@ -1201,8 +1205,6 @@
           if (r.coop.unlocked) { this.confetti(44); this.toast(t('friends.rapidBanner'), 3400); }
         }
         this.openSheet('friends', this._sheetOpts, true);
-      } else if (act === 'serialOpen') {
-        this.openSerial();
       } else if (act === 'trialTry') {
         const r = S().redeem(C().RAPID.trialCode);
         if (r.ok) {
@@ -1211,25 +1213,6 @@
           this.scene.spawnVehicles();
           this.openSheet(this.sheetName || 'rapid', this._sheetOpts, true);
         } else this.toast(r.reason === 'already' ? t('rapid.already') : t('rapid.invalid'));
-      } else if (act === 'redeem') {
-        const input = name === 'rapid' ? ($('#sheetBody').querySelector('#serialInput') || el) : el;
-        const code = (input.value || '').trim();
-        if (!code) return;
-        const r = S().redeem(code);
-        if (r.ok) {
-          this.closeSheet();
-          this.confetti(60);
-          this.parcel();
-          const names = r.items.map(i => MV.I18n.itemName(i))
-            .concat((r.pets || []).map(i => MV.I18n.petName(i)))
-            .concat((r.rides || []).map(i => MV.I18n.rideName(i))).join(', ');
-          this.toast(r.trial ? t('gift.claimed', { name: names }) : t('rapid.success', { name: r.name || names }));
-          this.scene.spawnVehicles();
-          this.scene.syncPets(false);
-          setTimeout(() => this.openSheet('decorate'), 900);
-        } else {
-          this.toast(r.reason === 'already' ? t('rapid.already') : t('rapid.invalid'));
-        }
       }
     },
 

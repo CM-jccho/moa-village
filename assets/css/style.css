@@ -46,7 +46,7 @@ img{max-width:100%}
 .ico{width:1.5em;height:1.5em;object-fit:contain;flex:none}
 .ico.in{width:1.3em;height:1.3em;vertical-align:-.28em}
 /* a button that starts with an image has another baseline than a text one: line both up */
-.btn{vertical-align:middle}
+.btn{vertical-align:middle;text-decoration:none}
 .modal-ico{text-align:center;font-size:2.2em;line-height:1}
 .modal-ico .ico{display:block;margin:-.25em auto}
 .hidden{display:none !important}
@@ -378,10 +378,10 @@ img{max-width:100%}
   border:1px solid rgba(255,255,255,.14);overflow:hidden;position:relative;
 }
 .set-orn .o canvas,.set-orn .o img{width:100%;height:100%;display:block;object-fit:contain;padding:2px}
-.set-note{font-size:.7em;opacity:.62;margin-top:8px;line-height:1.4}
-.set-foot{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.set-price{font-weight:800;font-size:.95em}
-.set-price small{display:block;font-size:.66em;opacity:.65;font-weight:600}
+.creator-card > *:not(.glow){position:relative}
+.set-card .pc-perks:last-child{margin-bottom:0}
+.cc-desc{font-size:.78em;opacity:.82;margin-top:3px;line-height:1.45}
+.cc-code{font-size:.74em;opacity:.82;margin-top:10px}
 .serial-row{display:flex;gap:7px;margin-top:9px}
 .serial-row input{
   flex:1;min-width:0;height:44px;border-radius:13px;border:1.5px solid rgba(42,36,56,.14);
@@ -389,6 +389,10 @@ img{max-width:100%}
   font-weight:700;letter-spacing:.05em;font-size:.9em;text-transform:uppercase;
 }
 .serial-row input:focus{outline:none;border-color:var(--coral);box-shadow:0 0 0 3px rgba(240,113,92,.15)}
+.code-card{padding:13px;margin-bottom:10px}
+.code-card h3{font-size:1.02em;font-weight:800}
+.code-msg{color:#b3392a;font-size:.8em;font-weight:700}
+.code-msg:not(:empty){margin-top:7px}
 .trial{
   margin-top:12px;padding:11px 12px;border-radius:14px;
   background:rgba(140,200,180,.14);border:1px dashed rgba(79,167,140,.45);
