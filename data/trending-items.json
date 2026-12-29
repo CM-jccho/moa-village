@@ -1,47 +1,44 @@
 {
-  "generated_at": "2026-12-28T18:56:35Z",
-  "hour_label": "2026-12-29T03",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2026-12-29T02:21:02Z",
+  "hour_label": "2026-12-29T11",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "전라남도",
-    "롯데그룹",
-    "삼성",
-    "옥주현",
-    "달 착륙"
+    "서울시교육청",
+    "추미애",
+    "재산세",
+    "방학",
+    "송가인"
   ],
-  "keywords": [
-    "달 착륙",
-    "golden knights vs wild"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "gate",
-      "score": 98,
-      "tag": "feed"
-    },
-    {
-      "id": "lamp",
-      "score": 98,
-      "tag": "feed"
-    },
-    {
       "id": "aurora",
-      "score": 92,
-      "tag": "feed"
-    },
-    {
-      "id": "gbell",
-      "score": 66,
+      "score": 84,
       "tag": "rotation"
     },
     {
-      "id": "fox",
-      "score": 60,
+      "id": "fence",
+      "score": 78,
       "tag": "rotation"
     },
     {
       "id": "snowglobe",
+      "score": 72,
+      "tag": "rotation"
+    },
+    {
+      "id": "gate",
+      "score": 66,
+      "tag": "rotation"
+    },
+    {
+      "id": "wreath",
+      "score": 60,
+      "tag": "rotation"
+    },
+    {
+      "id": "fox",
       "score": 55,
       "tag": "rotation"
     }
