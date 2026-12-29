@@ -1,19 +1,14 @@
-/* MOA Village — catalog: villages, ornaments, pets, rides, Rapid sets, sprites */
+/* MOA Village — catalog: villages, ornaments, pets, rides, rare sets, sprites */
 (function () {
   'use strict';
   window.MV = window.MV || {};
 
-  /* ---------------- Rapid config ----------------
-     실제 운영 시 이 블록의 storeUrl 과 각 세트의 buyUrl 만 바꾸면 됩니다.
-     (래피드 상품 페이지: https://www.latpeed.com/products/xxxxx)            */
+  /* ---------------- rare sets & serial codes ----------------
+     구매 링크는 없습니다. 세트는 아래 code 값을 입력해서 엽니다. */
   const RAPID = {
-    storeUrl: 'https://www.latpeed.com/',
-    /* 실제 판매 중인 래피드 상품 — MOA Daily · AI 세팅 팩 (9,900원) */
     creator: {
       id: 'creator',
-      name: ['MOA Daily · AI 세팅 팩', 'MOA Daily · AI Set-up Pack', 'MOA Daily · AI 套装包', 'MOA Daily · AIセットアップパック'],
-      price: 9900,
-      url: 'https://www.latpeed.com/products/VTtxq',
+      name: ['VIP 번들', 'VIP Bundle', 'VIP 套装', 'VIPバンドル'],
       code: 'MOA-VIP-2026',
       perks: ['perk.coins2', 'perk.supercar', 'perk.viporn', 'perk.rabbit'],
       items: ['kite', 'gbell'],
@@ -22,40 +17,37 @@
     trialCode: 'MOA-TRIAL-2026',
     sets: [
       {
-        id: 'snowset', accent: '#9fd2ff', glow: '#6aa9ff', price: 9900,
+        id: 'snowset', accent: '#9fd2ff', glow: '#6aa9ff',
         name: ['설강 리미티드 세트', 'Snowbell Limited Set', '雪铃限定套装', 'スノーベル限定セット'],
         desc: ['얼음 수정 · 리스 · 스노우 글로브 · 오로라 램프 + 달토끼', 'Ice Crystal · Wreath · Snow Globe · Aurora Lamp + Moon Rabbit', '冰晶 · 花环 · 雪花球 · 极光灯 + 月兔', '氷の結晶 · リース · スノーグローブ · オーロラランプ + 月うさぎ'],
         items: ['crystal', 'wreath', 'snowglobe', 'aurora'],
         pets: ['moonrabbit'],
         perks: ['perk.supercar', 'perk.rabbit', 'perk.orn4'],
-        code: 'MOA-SNOW-2026',
-        buyUrl: 'https://www.latpeed.com/products/VTtxq'
+        code: 'MOA-SNOW-2026'
       },
       {
-        id: 'sunset', accent: '#ffd08a', glow: '#f2a24b', price: 12900,
+        id: 'sunset', accent: '#ffd08a', glow: '#f2a24b',
         name: ['해바람 레어 세트', 'Sunpetal Rare Set', '日光花瓣稀有套装', 'ひだまりレアセット'],
         desc: ['회전목마 · 풍차 · 여우 등불', 'Carousel · Windmill · Lantern Fox', '旋转木马 · 风车 · 灯笼狐狸', 'メリーゴーランド · 風車 · 灯籠狐'],
         items: ['carousel', 'windmill', 'fox'],
         perks: ['perk.sleigh', 'perk.orn3', 'perk.coins2'],
-        code: 'MOA-SUNN-2026',
-        buyUrl: 'https://www.latpeed.com/products/VTtxq'
+        code: 'MOA-SUNN-2026'
       },
       {
-        id: 'lumen', accent: '#c9b4ff', glow: '#9a7bff', price: 14900,
+        id: 'lumen', accent: '#c9b4ff', glow: '#9a7bff',
         name: ['별빛 나이트 세트', 'Lumen Night Set', '星灯夜空套装', '星あかりナイトセット'],
         desc: ['별사슴 · 혜성 연 · 달빛 문 · 황금 종 + 썰매', 'Star Deer · Comet Kite · Moon Gate · Golden Bell + Sleigh', '星鹿 · 彗星风筝 · 月光门 · 金铃 + 雪橇', '星鹿 · 彗星凧 · 月の門 · 黄金の鐘 + そり'],
         items: ['deer', 'kite', 'gate', 'gbell'],
         rides: ['sleigh'],
         perks: ['perk.rabbit', 'perk.sleigh', 'perk.orn4'],
-        code: 'MOA-LUMN-2026',
-        buyUrl: 'https://www.latpeed.com/products/VTtxq'
+        code: 'MOA-LUMN-2026'
       }
     ],
     byCode(code) {
       const c = String(code || '').trim().toUpperCase().replace(/\s+/g, '');
       if (c === this.trialCode) return { trial: true, items: ['gate'], perks: ['perk.trial'], name: ['체험 선물', 'Trial gift', '体验礼物', '体験ギフト'] };
       if (c === this.creator.code) {
-        return { creator: true, items: this.creator.items, pets: this.creator.pets, perks: this.creator.perks, name: this.creator.name, url: this.creator.url };
+        return { creator: true, items: this.creator.items, pets: this.creator.pets, perks: this.creator.perks, name: this.creator.name };
       }
       for (const s of this.sets) if (s.code === c) return { set: s, items: s.items, perks: s.perks || [] };
       return null;

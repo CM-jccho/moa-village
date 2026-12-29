@@ -1,11 +1,10 @@
-/* MOA Village v2 — UI: HUD, radar, world missions, shop, decorate, friends, Rapid */
+/* MOA Village v2 — UI: HUD, radar, world missions, shop, decorate, friends, rare sets */
 (function () {
   'use strict';
   window.MV = window.MV || {};
   const C = () => MV.Catalog;
   const S = () => MV.Store;
   const t = (k, v) => MV.t(k, v);
-  const RAPID_URL = 'https://www.latpeed.com/products/VTtxq';
 
   const $ = (sel) => document.querySelector(sel);
   const $$ = (sel) => Array.prototype.slice.call(document.querySelectorAll(sel));
@@ -379,6 +378,7 @@
       $('#pcClose').addEventListener('click', () => this.hidePromo());
       $('#promoCard').addEventListener('click', (e) => {
         if (e.target.closest('[data-pc="keep"]')) this.hidePromo();
+        if (e.target.closest('[data-pc="sets"]')) { this.hidePromo(); this.openSheet('rapid'); }
       });
 
       /* full map click → ping */
@@ -532,7 +532,7 @@
         <div class="pc-set">${esc(p.perks ? p.perks : perks)}</div>
         <div class="pc-perks">${(set && set.perks || []).slice(0, 3).map(k => '<span>' + esc(t(k)) + '</span>').join('')}</div>
         <div class="pc-actions">
-          <a class="btn gold" href="${esc(p.url || RAPID_URL)}" target="_blank" rel="noopener">${esc(t('preview.view'))}</a>
+          <button class="btn gold" data-pc="sets">${esc(t('preview.view'))}</button>
           <button class="btn ghost" data-pc="keep">${esc(t('preview.keep'))}</button>
         </div>`;
       el.hidden = false;
@@ -558,7 +558,6 @@
             <button class="btn sm coral" type="submit">${esc(t('rapid.unlock'))}</button>
           </div>
           <p class="code-msg" role="alert"></p>
-          <p class="code-buy">${esc(t('rapid.noCode'))} <a href="${RAPID_URL}" target="_blank" rel="noopener">${esc(t('rapid.creatorBuy'))} ↗</a></p>
         </form>`;
     },
     bindCodeForm(root, onOk) {
@@ -586,7 +585,7 @@
       this.scene.syncPets(false);
       this.updateHud();
     },
-    /* code: optional, filled in from a ?code= link so a buyer only has to confirm */
+    /* code: optional, filled in from a ?code= link so the player only has to confirm */
     openSerial(code) {
       this.openModal(`
         <h3><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('serial.title'))}</h3>
@@ -634,7 +633,6 @@
           <button class="btn sm mint" data-mact="testsleigh"><img class="ico in" src="icons/ui/sled.png" alt=""> ${esc(t('showroom.testSleigh'))}</button>
         </div>
         <div class="modal-actions" style="margin-top:8px;flex-wrap:wrap">
-          <a class="btn sm" href="${RAPID_URL}" target="_blank" rel="noopener"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('showroom.browse'))}</a>
           <button class="btn sm ghost" data-mact="serial">🔑 ${esc(t('showroom.serial'))}</button>
         </div>
         <button class="btn wide ghost" style="margin-top:8px" data-mact="close">${esc(t('common.close'))}</button>
@@ -660,11 +658,12 @@
         <p class="lead" style="text-align:center">${esc(t('testdrive.body'))}</p>
         <div class="pc-perks" style="justify-content:center">${['perk.supercar', 'perk.sleigh', 'perk.coins2'].map(k => '<span>' + esc(t(k)) + '</span>').join('')}</div>
         <div class="modal-actions">
-          <a class="btn coral" href="${RAPID_URL}" target="_blank" rel="noopener" style="flex:1"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('testdrive.unlock'))}</a>
+          <button class="btn coral" data-mact="serial" style="flex:1">🔑 ${esc(t('showroom.serial'))}</button>
           <button class="btn ghost" data-mact="keep" style="flex:1">${esc(t('testdrive.keep'))}</button>
         </div>
       `);
       const card = $('#modalCard');
+      card.querySelector('[data-mact="serial"]').addEventListener('click', () => this.openSerial());
       card.querySelector('[data-mact="keep"]').addEventListener('click', () => this.closeModal());
     },
 
@@ -678,10 +677,11 @@
         <div class="kv"><span>${esc(t('profile.missions'))}</span><b>${fmt(st.missionsDone)}</b></div>
         <div class="kv"><span>${esc(t('profile.vip'))}</span><b>${st.vip ? 'ON ×2' : '—'}</b></div>
         <div class="modal-actions" style="margin-top:12px">
-          <a class="btn sm gold" href="${RAPID_URL}" target="_blank" rel="noopener"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('rapid.title'))}</a>
+          <button class="btn sm gold" data-mact="sets"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('rapid.title'))}</button>
           <button class="btn sm ghost" data-mact="close">${esc(t('common.close'))}</button>
         </div>
       `);
+      $('#modalCard').querySelector('[data-mact="sets"]').addEventListener('click', () => { this.closeModal(); this.openSheet('rapid'); });
       $('#modalCard').querySelector('[data-mact="close"]').addEventListener('click', () => this.closeModal());
     },
 
@@ -940,7 +940,6 @@
       }
 
       html += `<div class="section"><button class="btn ghost wide" data-act="showroom">🏎 ${esc(t('showroom.title'))} →</button></div>`;
-      html += `<div class="section"><a class="btn gold wide" href="${RAPID_URL}" target="_blank" rel="noopener"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('rapid.creatorShort'))} ↗</a></div>`;
       return html;
     },
 
@@ -1012,15 +1011,7 @@
           <div style="display:flex;gap:7px;margin-top:9px;flex-wrap:wrap">
             <button class="btn sm ghost" data-act="copyCoop">🔗 ${esc(t('friends.coopLink'))}</button>
             ${c.joined < c.max ? `<button class="btn sm mint" data-act="coopSim">+ ${esc(t('friends.coopSim'))}</button>` : ''}
-          </div>
-          ${c.unlocked ? `<div class="coop-rapid">
-            <b><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('friends.rapidTitle'))}</b>
-            <span>${esc(t('friends.rapidBanner'))}</span>
-            <div style="display:flex;gap:7px;margin-top:8px;flex-wrap:wrap">
-              <a class="btn sm gold" href="${RAPID_URL}" target="_blank" rel="noopener">${esc(t('rapid.creatorShort'))} ↗</a>
-              <button class="btn sm ghost" data-act="serialOpen">🔑 ${esc(t('rapid.serialTitle'))}</button>
-            </div>
-          </div>` : ''}`;
+          </div>`;
       }
 
       return `
@@ -1054,13 +1045,9 @@
       const creatorHtml = `
         <div class="set-card creator-card">
           <div class="glow"></div>
-          <div class="cc-kicker">OFFICIAL BUNDLE · LATPEED</div>
-          <h4>${esc(C().setName({ name: cr.name }))} <span class="cc-price">₩${fmt(cr.price)}</span></h4>
+          <h4><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(C().setName({ name: cr.name }))}</h4>
           <p class="cc-desc">${esc(t('rapid.creatorDesc'))}</p>
           <div class="pc-perks">${cr.perks.map(k => '<span>' + esc(t(k)) + '</span>').join('')}</div>
-          <div class="cc-actions">
-            <a class="btn gold" href="${cr.url}" target="_blank" rel="noopener"><img class="ico in" src="icons/ui/gem.png" alt=""> ${esc(t('rapid.creatorBuy'))} ↗</a>
-          </div>
           <div class="cc-code">🔑 ${esc(t('rapid.bundleCode'))} <code>${cr.code}</code></div>
         </div>`;
 
@@ -1079,11 +1066,6 @@
           <div class="set-desc">${esc(C().setDesc(set))}</div>
           <div class="set-orn">${thumbs}</div>
           <div class="pc-perks">${(set.perks || []).map(k => '<span>' + esc(t(k)) + '</span>').join('')}</div>
-          <div class="set-foot">
-            <span class="set-price">₩${fmt(set.price)}<small>Rapid</small></span>
-            <a class="btn sm gold" href="${set.buyUrl}" target="_blank" rel="noopener">${esc(t('rapid.buy'))} ↗</a>
-          </div>
-          <div class="set-note">🔑 ${esc(t('rapid.serialSub'))}</div>
         </div>`;
       }).join('');
 
@@ -1223,8 +1205,6 @@
           if (r.coop.unlocked) { this.confetti(44); this.toast(t('friends.rapidBanner'), 3400); }
         }
         this.openSheet('friends', this._sheetOpts, true);
-      } else if (act === 'serialOpen') {
-        this.openSerial();
       } else if (act === 'trialTry') {
         const r = S().redeem(C().RAPID.trialCode);
         if (r.ok) {

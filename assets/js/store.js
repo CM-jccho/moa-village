@@ -374,7 +374,7 @@
       this.emit('pet', {}); this.emit('ride', {});
       return {
         ok: true, items, pets, rides, set: r.set || null, trial: !!r.trial, creator: !!r.creator,
-        perks: r.perks || [], url: r.url || null,
+        perks: r.perks || [],
         name: r.set ? C().setName(r.set) : null
       };
     },
