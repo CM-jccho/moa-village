@@ -1,46 +1,44 @@
 {
-  "generated_at": "2026-12-29T10:48:16Z",
-  "hour_label": "2026-12-29T19",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2026-12-29T18:45:56Z",
+  "hour_label": "2026-12-30T03",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "김민경",
-    "북대서양 조약 기구",
-    "장봉도",
-    "마이클 버리",
-    "탄핵"
+    "설현",
+    "ai",
+    "종합 부동산 세",
+    "김진수",
+    "감염"
   ],
-  "keywords": [
-    "snowfall"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "snowman",
-      "score": 98,
-      "tag": "feed"
-    },
-    {
-      "id": "snowglobe",
-      "score": 93,
-      "tag": "feed"
-    },
-    {
-      "id": "crystal",
-      "score": 89,
-      "tag": "feed"
-    },
-    {
-      "id": "gbell",
-      "score": 66,
+      "id": "carousel",
+      "score": 84,
       "tag": "rotation"
     },
     {
       "id": "fox",
+      "score": 78,
+      "tag": "rotation"
+    },
+    {
+      "id": "gate",
+      "score": 72,
+      "tag": "rotation"
+    },
+    {
+      "id": "flower",
+      "score": 66,
+      "tag": "rotation"
+    },
+    {
+      "id": "snowglobe",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "mushroom",
+      "id": "flag",
       "score": 55,
       "tag": "rotation"
     }
