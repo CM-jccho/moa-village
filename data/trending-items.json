@@ -1,44 +1,48 @@
 {
-  "generated_at": "2026-12-29T18:45:56Z",
-  "hour_label": "2026-12-30T03",
-  "source": "rotation",
+  "generated_at": "2026-12-30T00:30:08Z",
+  "hour_label": "2026-12-30T09",
+  "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "설현",
-    "ai",
-    "종합 부동산 세",
-    "김진수",
-    "감염"
+    "한반도",
+    "투수",
+    "thứ hạng của everton gặp man city",
+    "앤서니 데이비스",
+    "화재"
   ],
-  "keywords": [],
+  "keywords": [
+    "앤서니 데이비스",
+    "golden knights vs blackhawks",
+    "seattle vs illinois"
+  ],
   "items": [
     {
-      "id": "carousel",
-      "score": 84,
-      "tag": "rotation"
+      "id": "lamp",
+      "score": 98,
+      "tag": "feed"
+    },
+    {
+      "id": "well",
+      "score": 92,
+      "tag": "feed"
+    },
+    {
+      "id": "boot",
+      "score": 89,
+      "tag": "feed"
+    },
+    {
+      "id": "mushroom",
+      "score": 87,
+      "tag": "feed"
     },
     {
       "id": "fox",
-      "score": 78,
-      "tag": "rotation"
-    },
-    {
-      "id": "gate",
-      "score": 72,
-      "tag": "rotation"
-    },
-    {
-      "id": "flower",
-      "score": 66,
-      "tag": "rotation"
-    },
-    {
-      "id": "snowglobe",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "flag",
+      "id": "windmill",
       "score": 55,
       "tag": "rotation"
     }
