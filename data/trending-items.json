@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-30T07:51:00Z",
-  "hour_label": "2026-12-30T16",
+  "generated_at": "2026-12-30T15:59:57Z",
+  "hour_label": "2026-12-31T00",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "배우",
-    "서경석",
-    "미래",
-    "전재수",
-    "박나래"
+    "올리브영",
+    "사찰",
+    "공소청",
+    "시그널",
+    "한양증권"
   ],
   "keywords": [
-    "2026 mbc 방송연예대상"
+    "비상식량"
   ],
   "items": [
     {
-      "id": "kite",
+      "id": "well",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "snowglobe",
-      "score": 78,
-      "tag": "rotation"
-    },
-    {
-      "id": "crystal",
-      "score": 72,
-      "tag": "rotation"
+      "id": "boot",
+      "score": 94,
+      "tag": "feed"
     },
     {
       "id": "mushroom",
+      "score": 91,
+      "tag": "feed"
+    },
+    {
+      "id": "flower",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "boot",
+      "id": "wreath",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "windmill",
+      "id": "lamp",
       "score": 55,
       "tag": "rotation"
     }
