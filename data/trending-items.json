@@ -1,43 +1,41 @@
 {
-  "generated_at": "2026-12-30T00:30:08Z",
-  "hour_label": "2026-12-30T09",
+  "generated_at": "2026-12-30T07:51:00Z",
+  "hour_label": "2026-12-30T16",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "한반도",
-    "투수",
-    "thứ hạng của everton gặp man city",
-    "앤서니 데이비스",
-    "화재"
+    "배우",
+    "서경석",
+    "미래",
+    "전재수",
+    "박나래"
   ],
   "keywords": [
-    "앤서니 데이비스",
-    "golden knights vs blackhawks",
-    "seattle vs illinois"
+    "2026 mbc 방송연예대상"
   ],
   "items": [
     {
-      "id": "lamp",
+      "id": "kite",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "well",
-      "score": 92,
-      "tag": "feed"
+      "id": "snowglobe",
+      "score": 78,
+      "tag": "rotation"
     },
     {
-      "id": "boot",
-      "score": 89,
-      "tag": "feed"
+      "id": "crystal",
+      "score": 72,
+      "tag": "rotation"
     },
     {
       "id": "mushroom",
-      "score": 87,
-      "tag": "feed"
+      "score": 66,
+      "tag": "rotation"
     },
     {
-      "id": "fox",
+      "id": "boot",
       "score": 60,
       "tag": "rotation"
     },
