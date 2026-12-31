@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-31T02:34:26Z",
-  "hour_label": "2026-12-31T11",
+  "generated_at": "2026-12-31T10:40:04Z",
+  "hour_label": "2026-12-31T19",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "연휴",
-    "캄보디아",
-    "차태현",
-    "이상일",
-    "굿파트너"
+    "김흥국",
+    "sbs 연기대상",
+    "홍수",
+    "international adoption",
+    "승리"
   ],
   "keywords": [
-    "연휴"
+    "sbs 연기대상"
   ],
   "items": [
     {
@@ -20,27 +20,27 @@
       "tag": "feed"
     },
     {
-      "id": "deer",
+      "id": "snowglobe",
       "score": 78,
       "tag": "rotation"
     },
     {
-      "id": "well",
+      "id": "pine",
       "score": 72,
       "tag": "rotation"
     },
     {
-      "id": "carousel",
+      "id": "fence",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "fence",
+      "id": "candy",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "fox",
+      "id": "bell",
       "score": 55,
       "tag": "rotation"
     }
