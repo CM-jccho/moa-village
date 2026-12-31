@@ -1,46 +1,44 @@
 {
-  "generated_at": "2026-12-31T10:40:04Z",
-  "hour_label": "2026-12-31T19",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2026-12-31T18:39:43Z",
+  "hour_label": "2027-01-01T03",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "김흥국",
-    "sbs 연기대상",
-    "홍수",
-    "international adoption",
-    "승리"
+    "new year's day",
+    "새해 첫날",
+    "주가",
+    "멜론",
+    "이상미"
   ],
-  "keywords": [
-    "sbs 연기대상"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "kite",
-      "score": 98,
-      "tag": "feed"
+      "id": "deer",
+      "score": 84,
+      "tag": "rotation"
     },
     {
-      "id": "snowglobe",
+      "id": "boot",
       "score": 78,
       "tag": "rotation"
     },
     {
-      "id": "pine",
+      "id": "aurora",
       "score": 72,
       "tag": "rotation"
     },
     {
-      "id": "fence",
+      "id": "well",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "candy",
+      "id": "fence",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "bell",
+      "id": "candy",
       "score": 55,
       "tag": "rotation"
     }
