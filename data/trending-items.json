@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-30T22:00:13Z",
-  "hour_label": "2026-12-31T07",
+  "generated_at": "2026-12-31T02:34:26Z",
+  "hour_label": "2026-12-31T11",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "aston villa vs liverpool",
-    "권희동",
-    "삼전 닉스",
-    "문화일보",
-    "에코프로"
+    "연휴",
+    "캄보디아",
+    "차태현",
+    "이상일",
+    "굿파트너"
   ],
   "keywords": [
-    "is anthony davis playing tonight"
+    "연휴"
   ],
   "items": [
     {
-      "id": "lamp",
+      "id": "kite",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "gate",
-      "score": 94,
-      "tag": "feed"
+      "id": "deer",
+      "score": 78,
+      "tag": "rotation"
     },
     {
-      "id": "aurora",
-      "score": 90,
-      "tag": "feed"
+      "id": "well",
+      "score": 72,
+      "tag": "rotation"
     },
     {
-      "id": "gbell",
+      "id": "carousel",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "bell",
+      "id": "fence",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "flag",
+      "id": "fox",
       "score": 55,
       "tag": "rotation"
     }
