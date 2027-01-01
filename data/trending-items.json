@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-31T18:39:43Z",
-  "hour_label": "2027-01-01T03",
+  "generated_at": "2027-01-01T00:24:48Z",
+  "hour_label": "2027-01-01T09",
   "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "new year's day",
-    "새해 첫날",
-    "주가",
-    "멜론",
-    "이상미"
+    "한화 이글스",
+    "철도",
+    "전북 현대 모터스 fc",
+    "맥도날드",
+    "버스"
   ],
   "keywords": [],
   "items": [
     {
-      "id": "deer",
+      "id": "candy",
       "score": 84,
       "tag": "rotation"
     },
     {
-      "id": "boot",
+      "id": "kite",
       "score": 78,
       "tag": "rotation"
     },
     {
-      "id": "aurora",
+      "id": "flower",
       "score": 72,
       "tag": "rotation"
     },
     {
-      "id": "well",
+      "id": "gate",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "fence",
+      "id": "aurora",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "candy",
+      "id": "fence",
       "score": 55,
       "tag": "rotation"
     }
