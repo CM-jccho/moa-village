@@ -1,47 +1,44 @@
 {
-  "generated_at": "2027-01-01T08:08:35Z",
-  "hour_label": "2027-01-01T17",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2027-01-01T16:36:29Z",
+  "hour_label": "2027-01-02T01",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "엘니뇨",
-    "사고",
-    "이승엽",
-    "청년문화패스",
-    "유시은"
+    "배준호",
+    "챔피언십",
+    "브리스틀 시티 대 웨스트 햄",
+    "네옴 sc 대 알아흘리 사우디",
+    "스완지 시티 대 찰턴"
   ],
-  "keywords": [
-    "김연경",
-    "star wars starfighter"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "kite",
-      "score": 98,
-      "tag": "feed"
-    },
-    {
-      "id": "star",
+      "id": "fox",
       "score": 84,
-      "tag": "feed"
-    },
-    {
-      "id": "deer",
-      "score": 82,
-      "tag": "feed"
+      "tag": "rotation"
     },
     {
       "id": "bench",
+      "score": 78,
+      "tag": "rotation"
+    },
+    {
+      "id": "pine",
+      "score": 72,
+      "tag": "rotation"
+    },
+    {
+      "id": "windmill",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "lamp",
+      "id": "kite",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "wreath",
+      "id": "gift",
       "score": 55,
       "tag": "rotation"
     }
