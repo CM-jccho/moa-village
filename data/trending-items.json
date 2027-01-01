@@ -1,44 +1,47 @@
 {
-  "generated_at": "2027-01-01T00:24:48Z",
-  "hour_label": "2027-01-01T09",
-  "source": "rotation",
+  "generated_at": "2027-01-01T08:08:35Z",
+  "hour_label": "2027-01-01T17",
+  "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "한화 이글스",
-    "철도",
-    "전북 현대 모터스 fc",
-    "맥도날드",
-    "버스"
+    "엘니뇨",
+    "사고",
+    "이승엽",
+    "청년문화패스",
+    "유시은"
   ],
-  "keywords": [],
+  "keywords": [
+    "김연경",
+    "star wars starfighter"
+  ],
   "items": [
     {
-      "id": "candy",
-      "score": 84,
-      "tag": "rotation"
-    },
-    {
       "id": "kite",
-      "score": 78,
-      "tag": "rotation"
+      "score": 98,
+      "tag": "feed"
     },
     {
-      "id": "flower",
-      "score": 72,
-      "tag": "rotation"
+      "id": "star",
+      "score": 84,
+      "tag": "feed"
     },
     {
-      "id": "gate",
+      "id": "deer",
+      "score": 82,
+      "tag": "feed"
+    },
+    {
+      "id": "bench",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "aurora",
+      "id": "lamp",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "fence",
+      "id": "wreath",
       "score": 55,
       "tag": "rotation"
     }
