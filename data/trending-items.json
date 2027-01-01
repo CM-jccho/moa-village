@@ -1,44 +1,46 @@
 {
-  "generated_at": "2027-01-01T16:36:29Z",
-  "hour_label": "2027-01-02T01",
-  "source": "rotation",
+  "generated_at": "2027-01-01T22:40:56Z",
+  "hour_label": "2027-01-02T07",
+  "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "배준호",
-    "챔피언십",
-    "브리스틀 시티 대 웨스트 햄",
-    "네옴 sc 대 알아흘리 사우디",
-    "스완지 시티 대 찰턴"
+    "박용진",
+    "사관학교",
+    "중국",
+    "버닝썬",
+    "중앙일보"
   ],
-  "keywords": [],
+  "keywords": [
+    "how many episodes in p valley season 3"
+  ],
   "items": [
     {
-      "id": "fox",
-      "score": 84,
-      "tag": "rotation"
+      "id": "flag",
+      "score": 98,
+      "tag": "feed"
+    },
+    {
+      "id": "lamp",
+      "score": 94,
+      "tag": "feed"
     },
     {
       "id": "bench",
-      "score": 78,
-      "tag": "rotation"
+      "score": 91,
+      "tag": "feed"
     },
     {
-      "id": "pine",
-      "score": 72,
-      "tag": "rotation"
-    },
-    {
-      "id": "windmill",
+      "id": "star",
       "score": 66,
       "tag": "rotation"
     },
     {
-      "id": "kite",
+      "id": "fence",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "gift",
+      "id": "pine",
       "score": 55,
       "tag": "rotation"
     }
