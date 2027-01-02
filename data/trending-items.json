@@ -1,47 +1,46 @@
 {
-  "generated_at": "2027-01-02T03:23:43Z",
-  "hour_label": "2027-01-02T12",
+  "generated_at": "2027-01-02T11:22:57Z",
+  "hour_label": "2027-01-02T20",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "불",
-    "자산",
-    "이수정",
-    "광명시",
-    "신지애"
+    "별이 빛나는 밤",
+    "보험",
+    "부산광역시",
+    "한동훈",
+    "채종협"
   ],
   "keywords": [
-    "bahrain",
-    "wall street journal cuba"
+    "별이 빛나는 밤"
   ],
   "items": [
     {
-      "id": "pine",
-      "score": 98,
-      "tag": "feed"
-    },
-    {
-      "id": "well",
-      "score": 98,
-      "tag": "feed"
-    },
-    {
       "id": "star",
-      "score": 94,
+      "score": 98,
       "tag": "feed"
     },
     {
-      "id": "boot",
-      "score": 94,
+      "id": "lamp",
+      "score": 98,
       "tag": "feed"
     },
     {
-      "id": "bell",
+      "id": "gate",
+      "score": 95,
+      "tag": "feed"
+    },
+    {
+      "id": "deer",
+      "score": 95,
+      "tag": "feed"
+    },
+    {
+      "id": "snowman",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "crystal",
+      "id": "fox",
       "score": 55,
       "tag": "rotation"
     }
