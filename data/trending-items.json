@@ -1,46 +1,47 @@
 {
-  "generated_at": "2027-01-01T22:40:56Z",
-  "hour_label": "2027-01-02T07",
+  "generated_at": "2027-01-02T03:23:43Z",
+  "hour_label": "2027-01-02T12",
   "source": "google-trends-rss+rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "박용진",
-    "사관학교",
-    "중국",
-    "버닝썬",
-    "중앙일보"
+    "불",
+    "자산",
+    "이수정",
+    "광명시",
+    "신지애"
   ],
   "keywords": [
-    "how many episodes in p valley season 3"
+    "bahrain",
+    "wall street journal cuba"
   ],
   "items": [
     {
-      "id": "flag",
+      "id": "pine",
       "score": 98,
       "tag": "feed"
     },
     {
-      "id": "lamp",
-      "score": 94,
-      "tag": "feed"
-    },
-    {
-      "id": "bench",
-      "score": 91,
+      "id": "well",
+      "score": 98,
       "tag": "feed"
     },
     {
       "id": "star",
-      "score": 66,
-      "tag": "rotation"
+      "score": 94,
+      "tag": "feed"
     },
     {
-      "id": "fence",
+      "id": "boot",
+      "score": 94,
+      "tag": "feed"
+    },
+    {
+      "id": "bell",
       "score": 60,
       "tag": "rotation"
     },
     {
-      "id": "pine",
+      "id": "crystal",
       "score": 55,
       "tag": "rotation"
     }
