@@ -1,46 +1,44 @@
 {
-  "generated_at": "2027-01-02T11:22:57Z",
-  "hour_label": "2027-01-02T20",
-  "source": "google-trends-rss+rotation",
+  "generated_at": "2027-01-02T18:16:39Z",
+  "hour_label": "2027-01-03T03",
+  "source": "rotation",
   "feeds_read": 2,
   "feed_sample": [
-    "별이 빛나는 밤",
-    "보험",
-    "부산광역시",
-    "한동훈",
-    "채종협"
+    "리버풀",
+    "세리에 a",
+    "thứ hạng của brighton gặp man utd",
+    "liverpool vs coventry",
+    "가오슝"
   ],
-  "keywords": [
-    "별이 빛나는 밤"
-  ],
+  "keywords": [],
   "items": [
     {
-      "id": "star",
-      "score": 98,
-      "tag": "feed"
+      "id": "aurora",
+      "score": 84,
+      "tag": "rotation"
+    },
+    {
+      "id": "windmill",
+      "score": 78,
+      "tag": "rotation"
     },
     {
       "id": "lamp",
-      "score": 98,
-      "tag": "feed"
+      "score": 72,
+      "tag": "rotation"
     },
     {
-      "id": "gate",
-      "score": 95,
-      "tag": "feed"
-    },
-    {
-      "id": "deer",
-      "score": 95,
-      "tag": "feed"
-    },
-    {
-      "id": "snowman",
-      "score": 60,
+      "id": "gbell",
+      "score": 66,
       "tag": "rotation"
     },
     {
       "id": "fox",
+      "score": 60,
+      "tag": "rotation"
+    },
+    {
+      "id": "deer",
       "score": 55,
       "tag": "rotation"
     }
